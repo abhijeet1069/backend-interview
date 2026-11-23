@@ -87,6 +87,41 @@ public List<String> fizzBuzz(int n) {
     }
 ```
 
+## LC 9 Palindrome Number
+
+```java
+/**
+Given an integer x, return true if x is a palindrome, and false otherwise.
+
+Example 1:
+Input: x = 121
+Output: true
+Explanation: 121 reads as 121 from left to right and from right to left.
+
+Example 2:
+Input: x = -121
+Output: false
+Explanation: From left to right, it reads -121. From right to left, it becomes 121-. 
+Therefore it is not a palindrome.
+*/
+
+public boolean isPalindrome(int x) {
+		if(x < 0)
+            return false; //negative numbers will always return false
+		return x == reverse(num);
+    }
+	
+    // this logic reverses negative numbers also
+	private int reverse(long num) {
+		long reverse = 0;
+		while(num != 0) {
+			reverse  = (reverse*10) + (num%10); 
+			num /= 10;
+		}
+		return reverse;
+	}
+```
+
 ## LC 7 : Reverse Integer
 
 ```java
@@ -103,7 +138,17 @@ Output: 321
 Example 2:
 Input: x = -123
 Output: -321
- * 
+
+Reverse goes in below order.
+Suppose, num = 123
+
+reverse = 0;
+reverse = 0*10+3 = 3 //check
+reverse = 3*10+2 = 32 //check
+reverse = 32*10+1 = 321
+
+So, for reverse to not overflow it has to be checked with Integer.MAX_VALUE/10
+* 
 */
 
 public int reverse(int num) {
@@ -111,17 +156,13 @@ public int reverse(int num) {
     while(num != 0){
         int digit = num % 10;
         num /= 10;
-        /**
-        check if adding last digit causes overflow
-        Integer.MAX_VALUE =  2147483647
-        Integer.MIN_VALUE = -2147483648
-        **/
+        
         if (reverse > Integer.MAX_VALUE/10 ||
             (reverse == Integer.MAX_VALUE/10 && digit > 7))
                 return 0;
 
         if (reverse < Integer.MIN_VALUE/10 ||
-            (reverse == Integer.MIN_VALUE/10 && digit > 8))
+            (reverse == Integer.MIN_VALUE/10 && digit > 8)) // /10 returns the first digits
                 return 0;
 
         //this step increases the size of reverse so check before for overflow

@@ -2,6 +2,8 @@
 
 A comprehensive interview-preparation map for experienced Java/Spring backend roles.
 
+Should take 6-9 months to complete, So by June 27 start applying.
+
 ## Suggested High-Level Order
 
 ### Phase 1 — Interview Core
