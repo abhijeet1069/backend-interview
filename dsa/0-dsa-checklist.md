@@ -9,14 +9,14 @@
 - [x] LC 121: Best Time to Buy and Sell Stock
 - [x] LC 217: Contains Duplicate
 - [x] LC 238: Product of Array Except Self
-- [x] LC 53: Maximum Subarray - uses Kadane's algorithm
-- [x] LC 152: Maximum Product Subarray - tricky, uses modified Kadane's algorithm
+- [x] LC 53: Maximum Subarray
+- [x] LC 152: Maximum Product Subarray
 - [x] LC 88: Merge Sorted Array
 - [x] LC 283: Move Zeroes
 - [x] LC 26: Remove Duplicates from Sorted Array
 - [x] LC 27: Remove Element
 - [x] LC 977: Squares of a Sorted Array
-- [x] LC 15: 3Sum - tricky
+- [x] LC 15: 3Sum
 - [x] LC 11: Container With Most Water
 - [x] LC 42: Trapping Rain Water
 - [x] LC 75: Sort Colors
@@ -31,19 +31,19 @@
 
 - [x] LC 643: Maximum Average Subarray I
 - [x] LC 3:  Longest Substring Without Repeating Characters
-- [x] LC 424:  Longest Repeating Character Replacement - tricky
+- [x] LC 424:  Longest Repeating Character Replacement
 - [x] LC 567: Permutation in String
 - [x] LC 438:  Find All Anagrams in a String
 - [x] LC 209: Minimum Size Subarray Sum
-- [x] LC 76: Minimum Window Substring - tricky and more revision required
-- [x] LC 239: Sliding Window Maximum — tricky used monotonic queue
+- [x] LC 76: Minimum Window Substring
+- [x] LC 239: Sliding Window Maximum
 
 ### Math / Number Theory
 
 - [x] LC 412: Fizz Buzz
 - [x] LC 9: Palindrome Number
-- [x] LC 7: Reverse Integer - good problem, one needs to know Integer.MAX_VALUE
-- [x] LC 202: Happy Number - good problem, uses Floyd's cycle detection algorithm
+- [x] LC 7: Reverse Integer
+- [x] LC 202: Happy Number
 - [x] LC 50: Pow(x, n)
 - [ ] LC 69: Sqrt(x)
 - [ ] LC 204: Count Primes

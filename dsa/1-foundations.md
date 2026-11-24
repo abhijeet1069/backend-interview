@@ -33,8 +33,6 @@ Big-Omega describes an asymptotic lower bound on the growth of a function.
 
 Big-Theta describes an asymptotically tight bound.
 
-
-
 ## Space Complexity
 
 Space complexity describes how the memory requirements of an algorithm grow with input size.

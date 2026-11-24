@@ -1,6 +1,6 @@
 # Math and Number Theory
 
-## If else priority, LC 412: Fizz Buzz
+## If else priority, LC 412 Fizz Buzz
 
 ```java
 /**
@@ -97,7 +97,7 @@ public boolean isPalindrome(int x) {
     * Value Range -  0 - 65,535 (\u0000 to \uffff)
     * Default value -  \u0000
 
-## Preventing overflow, LC 7 : Reverse Integer
+## Preventing overflow, LC 7 Reverse Integer
 
 ```java
 /**
@@ -151,7 +151,7 @@ public int reverse(int num) {
 }
 ```
 
-## Floyd Cycle detection algorithm, LC 202: Happy Number
+## Floyd Cycle detection algorithm, LC 202 Happy Number
 
 ```java
 /**
@@ -221,7 +221,7 @@ public class HappyNumber {
 }
 ```
 
-## Fast Exponentiation, LC 50: Pow(x,n)
+## Fast Exponentiation, LC 50 Pow(x,n)
 
 ```java
 /**
@@ -264,7 +264,7 @@ public double myPow(double x, int n) {
 }
 ```
 
-## Binary Search, LC 50: Pow(x,n)
+## Binary Search, LC 69 Sqrt(x)
 
 ```java
 /**
@@ -287,22 +287,22 @@ integer, 2 is returned.
 **/
 
 public int mySqrt(int x) {
-        int low = 0, high = x;
-        int ans = 0;
-        while(low <= high) {
-        	int mid = low + (high-low)/2;
-        	// problem comes for numbers which are not perfect squares like 7
-            // also casting long is essential, as mid*mid will overflow 32 bits
-        	if((long)mid*mid <= x) {
-        		ans = mid; //keep on updating ans with higher values
-        		low = mid+1; //search right half
-        	}
-        	else
-        		high = mid-1; //search left half
+    int low = 0, high = x;
+    int ans = 0;
+    while(low <= high) {
+        int mid = low + (high-low)/2;
+        // problem comes for numbers which are not perfect squares like 7
+        // also casting long is essential, as mid*mid will overflow 32 bits
+        if((long)mid*mid <= x) {
+        	ans = mid; //keep on updating ans with higher values
+        	low = mid+1; //search right half
+        }
+        else
+        	high = mid-1; //search left half
         }
         return ans;
     }
 ```
 
-## Newton-Raphson method, LC 50: Pow(x,n)
+## Newton-Raphson method, LC 69 Sqrt(x)
 

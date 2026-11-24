@@ -3,7 +3,7 @@
 I am noticing that Leetcode is all about finding patterns. And read questions in between
 the lines. Purposefully, it will make you deviate. 
 
-## 1. Two Sum
+## LC 1 Two Sum
 
 ```java
 /**
@@ -28,7 +28,7 @@ public int[] twoSum(int[] nums, int target) {
         return new int[]{};
     }
 ```
-## 167. Two Sum II - Input Array Is Sorted
+## LC 167 Two Sum II - Input Array Is Sorted
 
 ```java
 /**
@@ -62,7 +62,7 @@ Explanation: The sum of 2 and 7 is 9. Therefore, index1 = 1, index2 = 2. We retu
 ```
 
 
-## 2. Best Time to Buy and Sell Stock
+## LC 121 Best Time to Buy and Sell Stock
 
 ```java
 /**
@@ -94,7 +94,7 @@ public int maxProfit(int[] prices) {
 }
 ```
 
-## 3. Contains Duplicate
+## LC 217 Contains Duplicate
 
 First intuition is to use a HashMap and check count, but its a wrong abstraction. 
 Used a HashSet and running time reduced to half. If you read carefully, this problem 
@@ -129,7 +129,7 @@ public boolean containsDuplicate(int[] nums) {
     }
 ```
 
-## 4. Product of Array Except Self
+## Prefix Suffix Sum, LC 238 Product of Array Except Self
 
 ```java
 /**
@@ -163,7 +163,7 @@ public int[] productExceptSelf(int[] nums) {
         return result;
     }
 ```
-## 5. Maximum Subarray — Kadane algorithm
+## Kadane Algorithm, LC 53 Maximum Subarray
 
 Kadane Algorithm - finds max subarray
 
@@ -192,7 +192,7 @@ public int maxSubArray(int[] nums) {
     }
 ```
 
-## 6. Maximum Product Subarray - Modified Kadane Algorithm
+## Modified Kadane Algorithm, LC 152 Maximum Product Subarray
 
 ```java
 /**
@@ -227,7 +227,7 @@ public int maxProduct(int[] nums) {
     }	
 ```
 
-## 7. Merge Sorted Array - Mergesort part
+## LC 88 Merge Sorted Array
 
 ```java
 /**
@@ -272,7 +272,7 @@ public int maxProduct(int[] nums) {
     }
 ```
 
-## 8. Move Zeroes
+## LC 283 Move Zeroes
 
 ```java
 /**
@@ -299,7 +299,7 @@ public void moveZeroes(int[] nums) {
     }
 ```
 
-## 9. Remove Duplicates from Sorted Array
+## LC 26 Remove Duplicates from Sorted Array
 
 ```java
 /**
@@ -328,7 +328,7 @@ public int removeDuplicates(int[] nums) {
     }
 ```
 
-## 10. Remove Element
+## LC 27 Remove Element
 
 ```java
 /**
@@ -356,7 +356,7 @@ public int removeElement(int[] nums, int val) {
     }
 ```
 
-## 11. Squares of a Sorted Array
+## LC 977 Squares of a Sorted Array
 
 ```java
 /**
@@ -392,7 +392,7 @@ public int[] sortedSquares(int[] nums) {
 
 ```
 
-## 12. 3Sum
+## LC 15 3Sum
 
 ```java
 
@@ -455,7 +455,7 @@ public List<List<Integer>> threeSum(int[] nums) {
 
 ```
 
-## 13. Container With Most Water
+## LC 11 Container With Most Water
 
 ```java
 /**
@@ -491,7 +491,7 @@ public int maxArea(int[] height) {
 }
 ```
 
-## 14. Trapping Rain Water
+## LC 42 Trapping Rain Water
 
 ```java
 /**
@@ -537,7 +537,7 @@ public int trap(int[] height) {
 ```
 
 
-## 15. Sort Colors
+## LC 75 Sort Colors
 
 ```java
 /**
@@ -570,7 +570,7 @@ public void sortColors(int[] nums) {
 }
 ```
 
-## 16. Rotate Array
+## LC 189 Rotate Array
 
 ```java
 /**
@@ -608,7 +608,7 @@ rotate 3 steps to the right: [5,6,7,1,2,3,4]
     }
 ```
 
-## 17. Majority Element — Boyre Moore voting algorithm
+## Boyre Moore voting algorithm, LC 169 Majority Element
 
 ```java
 /**

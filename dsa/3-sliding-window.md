@@ -19,7 +19,7 @@ Example: Maximum sum of any subarray of size k.
 Here, the window size is predetermined.
 
 
-## Max Avg Subarray 1 - Sliding Window of fixed length
+## Sliding Window of fixed length, LC 643 Max Avg Subarray 1 
 
 ```java
 /**
@@ -48,7 +48,7 @@ public double findMaxAverage(int[] nums, int k) {
 }
 ```
 
-## Longest Substring Without Repeating Characters - Sliding window of variable size
+## Sliding window of variable size, LC 3 Longest Substring Without Repeating Characters 
 
 
 ```java
@@ -77,7 +77,7 @@ correct answers.
     }
 ```
 
-## Longest Repeating Character Replacement
+## LC 424 Longest Repeating Character Replacement
 
 
 ```java
@@ -113,7 +113,7 @@ public int characterReplacement(String s, int k) {
 }
 ```
 
-## Permutation in String
+## LC 567 Permutation in String
 
 ```java
 /**
@@ -154,7 +154,7 @@ public boolean checkInclusion(String s1, String s2) {
     }
 ```
 
-## Minimum Size Subarray Sum
+## LC 209 Minimum Size Subarray Sum
 
 ```java
 /**
@@ -186,7 +186,7 @@ public int minSubArrayLen(int target, int[] nums) {
     }
 ```
 
-## Min Window Substring
+## LC 76 Min Window Substring
 
 ```java
 /**
@@ -249,7 +249,7 @@ public String minWindow(String s, String t) {
 
 ```
 
-## Sliding Window Maximum
+## LC 239 Sliding Window Maximum
 
 ```java
 /**
