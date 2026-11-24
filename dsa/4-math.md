@@ -1,58 +1,6 @@
 # Math and Number Theory
 
-## Java primtive types and sizes
-
-* int
-    * size - 32 bits
-    * Value Range -  -2,147,483,648 to 2,147,483,647 (-2^31 to 2^31-1)
-    * Default value -  0
-
-* long
-    * size - 64 bits
-    * Value Range -  -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 (-2^63 to 2^63-1)
-    * Default value -  0L
-
-* float
-    * size - 32 bits
-    * Value Range -  6-7 digits of precision
-    * Default value -  0.0f
-
-* double
-    * size - 64 bits
-    * Value Range -  15-17 digits of precision
-    * Default value -  0.0fd
-
-* char
-    * size - 16 bits
-    * Value Range -  0 - 65,535 (\u0000 to \uffff)
-    * Default value -  \u0000
-
-## Fast exponentation
-
-```java
-/*
-Fast exponentiation (binary exponentiation) is an algorithm to calculate powers efficiently.
-
-a^n = (a^(a/2))^2 ; if n is even
-a^n = a*(a^(n-1/2))^2 ; if n is odd
-
-This reduces number of operations from O(n) to O(log n)
- * **/
-public class FastExponentiation {
-	public long pow(long base, int exp) {
-		long result = 1;
-		while(exp > 0) {
-			if(exp%2 == 1)
-				result *= base;
-			base*=base;
-			exp /= 2;
-		}
-		return result;
-	}
-}
-```
-
-## LC 412: Fizz Buzz
+## If else priority, LC 412: Fizz Buzz
 
 ```java
 /**
@@ -87,7 +35,7 @@ public List<String> fizzBuzz(int n) {
     }
 ```
 
-## LC 9 Palindrome Number
+## Reverse a number, LC 9 Palindrome Number
 
 ```java
 /**
@@ -122,7 +70,34 @@ public boolean isPalindrome(int x) {
 	}
 ```
 
-## LC 7 : Reverse Integer
+## Java primtive types and sizes
+
+* int
+    * size - 32 bits
+    * Value Range -  -2,147,483,648 to 2,147,483,647 (-2^31 to 2^31-1)
+    * Default value -  0
+
+* long
+    * size - 64 bits
+    * Value Range -  -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 (-2^63 to 2^63-1)
+    * Default value -  0L
+
+* float
+    * size - 32 bits
+    * Value Range -  6-7 digits of precision
+    * Default value -  0.0f
+
+* double
+    * size - 64 bits
+    * Value Range -  15-17 digits of precision
+    * Default value -  0.0fd
+
+* char
+    * size - 16 bits
+    * Value Range -  0 - 65,535 (\u0000 to \uffff)
+    * Default value -  \u0000
+
+## Preventing overflow, LC 7 : Reverse Integer
 
 ```java
 /**
@@ -157,12 +132,16 @@ public int reverse(int num) {
         int digit = num % 10;
         num /= 10;
         
+        // Integer.MIN_VALUE = 2147483647. If reverse = 214748364
+        // appending any digit greater than 7 will overflow
         if (reverse > Integer.MAX_VALUE/10 ||
             (reverse == Integer.MAX_VALUE/10 && digit > 7))
                 return 0;
 
+        // Integer.MIN_VALUE = -2147483648. If reverse = -214748364
+        // appending any digit greater than 8 will overflow
         if (reverse < Integer.MIN_VALUE/10 ||
-            (reverse == Integer.MIN_VALUE/10 && digit > 8)) // /10 returns the first digits
+            (reverse == Integer.MIN_VALUE/10 && digit > 8)) 
                 return 0;
 
         //this step increases the size of reverse so check before for overflow
@@ -172,7 +151,7 @@ public int reverse(int num) {
 }
 ```
 
-## LC 202: Happy Number
+## Floyd Cycle detection algorithm, LC 202: Happy Number
 
 ```java
 /**
@@ -202,27 +181,128 @@ Output: false
  * 
 */
 
-public int reverse(int num) {
-    int reverse = 0;
-    while(num != 0){
-        int digit = num % 10;
-        num /= 10;
-        /**
-        check if adding last digit causes overflow
-        Integer.MAX_VALUE =  2147483647
-        Integer.MIN_VALUE = -2147483648
-        **/
-        if (reverse > Integer.MAX_VALUE/10 ||
-            (reverse == Integer.MAX_VALUE/10 && digit > 7))
-                return 0;
-
-        if (reverse < Integer.MIN_VALUE/10 ||
-            (reverse == Integer.MIN_VALUE/10 && digit > 8))
-                return 0;
-
-        //this step increases the size of reverse so check before for overflow
-        reverse = reverse*10 + digit; 
+public class HappyNumber {
+    //used as a cache
+	static Map<Integer,Integer> map = new HashMap<>();
+	
+    //uses floyd cycle detection algorithm
+	public boolean isHappy(int n) {
+		
+		int slow = n, fast = n;
+        //will have to use do-while loop 
+        // as normal while loop will fail in first try itself as slow and fast are both equal 
+		do{
+        	slow = getNext(slow);
+        	fast = getNext(getNext(fast));
+        }while(slow != fast);
+        
+        //once you reach 1 you can't escape it, you will keep getting one
+        return slow == 1;
     }
-    return reverse;
+	
+	
+	private int getNext(int num) {
+		if(map.containsKey(num))
+			return map.get(num);
+		map.put(num, sumOfSquares(num));
+		return map.get(num);
+	}
+
+	//returns sum of squares of digits
+	private int sumOfSquares(int num) {
+		int sum = 0;
+		while(num != 0) {
+			int dig = num%10;
+			sum += dig*dig;
+			num /= 10;
+		}
+		return sum;
+	}
 }
 ```
+
+## Fast Exponentiation, LC 50: Pow(x,n)
+
+```java
+/**
+
+Fast exponentiation (binary exponentiation) is an algorithm to calculate powers efficiently.
+
+a^n = (a^(a/2))^2 ; if n is even
+a^n = a*(a^(n-1/2))^2 ; if n is odd
+
+This reduces number of operations from O(n) to O(log n)
+
+Implement pow(x, n), which calculates x raised to the power n (i.e., xn). 
+
+Example 1:
+Input: x = 2.00000, n = 10
+Output: 1024.00000
+
+Example 2:
+Input: x = 2.10000, n = 3
+Output: 9.26100
+
+Example 3:
+Input: x = 2.00000, n = -2
+Output: 0.25000
+Explanation: 2-2 = 1/22 = 1/4 = 0.25
+**/
+
+public double myPow(double x, int n) {
+	double res = 1.0;
+    //converted to long to prevent the case of Integer.MIN_VALUE
+    //also casting of input param to 
+	long exp = Math.abs((long)n); 
+	while (exp > 0) {
+		if ((exp & 1) == 1) // if odd
+			res *= x;
+		x *= x;
+		exp /= 2;
+	}
+	return n < 0 ? 1.0/res : res;
+}
+```
+
+## Binary Search, LC 50: Pow(x,n)
+
+```java
+/**
+Given a non-negative integer x, return the square root of x rounded down to 
+the nearest integer. The returned integer should be non-negative as well.
+
+You must not use any built-in exponent function or operator.
+
+Example 1:
+Input: x = 4
+Output: 2
+Explanation: The square root of 4 is 2, so we return 2.
+
+Example 2:
+Input: x = 8
+Output: 2
+Explanation: The square root of 8 is 2.82842..., and since we round it down to the nearest 
+integer, 2 is returned.
+
+**/
+
+public int mySqrt(int x) {
+        int low = 0, high = x;
+        int ans = 0;
+        while(low <= high) {
+        	int mid = low + (high-low)/2;
+        	// problem comes for numbers which are not perfect squares like 7
+            // also casting long is essential, as mid*mid will overflow 32 bits
+        	if((long)mid*mid <= x) {
+        		ans = mid; //keep on updating ans with higher values
+        		low = mid+1; //search right half
+        	}
+        	else
+        		high = mid-1; //search left half
+        }
+        return ans;
+    }
+```
+
+## Newton-Raphson method, LC 50: Pow(x,n)
+
