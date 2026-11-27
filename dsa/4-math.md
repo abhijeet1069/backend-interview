@@ -306,3 +306,16 @@ public int mySqrt(int x) {
 
 ## Newton-Raphson method, LC 69 Sqrt(x)
 
+![Newton Raphson method](images/newton.jpg)
+
+```java
+public int sqrtNewtonRaphson(int x) {
+	long y = x; //inital guess, also made long to prevent overflow
+	while(y*y > x) {
+		y = (y+x/y)/2;
+	}
+	return (int)y;
+}
+```
+
+## Eratosthenes Sieve

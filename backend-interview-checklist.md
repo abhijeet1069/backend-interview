@@ -50,7 +50,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [x] Variables and data types
 - [x] Primitive vs reference types
 - [x] Classes and objects
-- [ ] Constructors
+- [x] Constructors
 - [ ] `this`
 - [ ] `static`
 - [ ] `final`

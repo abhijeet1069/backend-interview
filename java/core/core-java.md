@@ -139,3 +139,101 @@ A constructor initializes an object when it is created.
 Car car1 = new Car("Toyota", 50);
 
 ```
+
+## this
+
+In Java, this is a reference to the current object - the object whose instance method or
+constructor is currently executing.
+
+### accessing instance variables
+
+```java
+public class Employee {
+    String name;
+
+    void setName(String name) {
+        this.name = name; //assigning parameter value to instance variable
+    }
+}
+```
+
+### calling another instance method
+
+```java
+public class Calculator {
+
+    void add(int a, int b) {
+        System.out.println(a + b);
+    }
+
+    void calculate() {
+        this.add(10, 20); //using this to invoke another method of same object
+    }
+}
+```
+
+### constructor chaining using this
+
+```java
+public class Employee {
+
+    String name;
+    int age;
+
+    Employee() {
+        this("Unknown", 0); //invokes the parameterized constructor
+    }
+
+    Employee(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+```
+
+### passing the current object as an argument
+
+```java
+/*
+Output:
+Registering...
+Employee registration complete
+
+A callback is essentially a mechanism where you give another component something it can invoke later when a particular 
+event or condition occurs.
+ * **/
+
+interface RegistrationCallback{
+	void onRegistrationComplete();
+}
+
+class Employee implements RegistrationCallback{
+
+	@Override
+	public void onRegistrationComplete() {
+		System.out.println("Employee registration complete");
+	}
+	
+	void register() {
+		Registry.add(this); //current object is the argument here
+	}
+}
+
+class Registry{
+	static void add(RegistrationCallback callback) {
+		System.out.println("Registering...");
+		callback.onRegistrationComplete();
+	}
+}
+
+public class App 
+{
+    public static void main( String[] args )
+    {
+        Employee alice = new Employee();
+        Registry.add(alice);
+    }
+}
+```
+
+### returning the current object
