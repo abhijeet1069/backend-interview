@@ -51,8 +51,8 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [x] Primitive vs reference types
 - [x] Classes and objects
 - [x] Constructors
-- [ ] `this`
-- [ ] `static`
+- [x] `this`
+- [x] `static`
 - [ ] `final`
 - [ ] Access modifiers
 - [ ] Encapsulation

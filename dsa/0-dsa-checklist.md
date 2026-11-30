@@ -46,8 +46,8 @@
 - [x] LC 202: Happy Number
 - [x] LC 50: Pow(x, n)
 - [x] LC 69: Sqrt(x)
-- [ ] LC 204: Count Primes
-- [ ] LC 171: Excel Sheet Column Number
+- [x] LC 204: Count Primes
+- [x] LC 171: Excel Sheet Column Number
 - [ ] LC 12: Integer to Roman
 - [ ] LC 13: Roman to Integer
 

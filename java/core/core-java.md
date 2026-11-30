@@ -117,14 +117,22 @@ class Employee {
 
 ## Class
 
-A class defines the state and behavior that its objects will have.
+A class is a programmer defined type that defines the state and behavior that its objects will have.
 
 * State : represented by fields
 * Behavior : represented by methods
 
+(A type defines the set of values an expression can represent and the operations that can be performed on those values.)
+
+- A class can be a supertype of another class.
+- An interface can be a supertype of a class.
+- An interface can also be a supertype of another interface.
+
 ## Objects
 
-An object is a runtime instance of a class.
+An object is a concrete entity created at runtime that has identity, state and behavior.
+
+## Constructor
 
 A constructor initializes an object when it is created.
 
@@ -237,3 +245,185 @@ public class App
 ```
 
 ### returning the current object
+
+```java
+
+public class Post {
+	private final String title;
+	private final String text;
+	private final String category;
+	
+	Post(Builder builder){
+		this.title = builder.title;
+        this.text = builder.text;
+        this.category = builder.category;
+	}
+	
+	public static class Builder {
+        private String title;
+        private String text;
+        private String category;
+
+        public Builder title(String title) {
+            this.title = title;
+            return this; //returns current object
+        }
+
+        public Builder text(String text) {
+            this.text = text;
+            return this;
+        }
+
+        public Builder category(String category) {
+            this.category = category;
+            return this;
+        }
+
+        public Post build() {
+            return new Post(this);
+        }
+    }
+
+	@Override
+	public String toString() {
+		return "Post [title=" + title + ", text=" + text + ", category=" + category + "]";
+	}
+}
+
+public class App 
+{
+    public static void main( String[] args )
+    {
+    	Post post = new Post.Builder()
+    			.title("Hello")
+    			.text("Hello World!")
+    			.category("new")
+    			.build();
+    	// Post [title=Hello, text=Hello World!, category=new]
+    	System.out.println(post);
+    }
+}
+
+```
+
+## static
+
+In Java, static means a member belongs to the class itself, rather than to each individual object.
+
+In Java, a top-level (outer) class cannot be declared static because there is no enclosing class for it to belong to.
+
+### static fields hold class-wide data
+
+```java
+class Counter {
+    static int total = 0; // shared by all Counter objects
+    int value = 0;        // separate for each object
+
+    Counter() {
+        total++;
+        value++;
+    }
+}
+
+Counter a = new Counter();
+Counter b = new Counter();
+
+System.out.println(Counter.total); // 2
+System.out.println(a.value);       // 1
+System.out.println(b.value);       // 1
+
+```
+
+### static methods can be called without creating an object
+
+```java
+class MathUtil {
+    static int square(int n) {
+        return n * n;
+    }
+}
+
+//main class
+int result = MathUtil.square(5);
+
+// static methods can't directly access instance variables
+class Employee {
+    String name;
+
+    static void display() {
+        System.out.println(name); // Compilation error
+    }
+}
+
+// they can access instance members through an explicitly supplied object
+static void display(Employee e) {
+    System.out.println(e.name);
+}
+
+//satic methods cannot use this
+class Test {
+
+    static void display() {
+        System.out.println(this); // Compilation error
+    }
+}
+```
+
+### static initializr blocks run once when the class is initialized
+
+```java
+// Hello World 1
+// Hello World 2
+// Bye World
+
+public class StaticBlock {
+	
+	static {
+		System.out.println("Hello World 1");
+	}
+	
+	static {
+		System.out.println("Hello World 2");
+	}
+	
+	static void bye() {
+		System.out.println("Bye World");
+	}
+	
+	public static void main(String[] args) {
+		bye();
+	}
+}
+```
+
+### static nested classes can be created without an instance of outer class
+
+```java
+public class OuterClass {
+	static {
+		System.out.println("1. Outerclass static block executes");
+		NestedClass.sayHello();
+	}
+	
+	public static class NestedClass{
+		static {
+			System.out.println("2. NestedClass static block executed");
+		}
+		
+		public static void sayHello() {
+			System.out.println("3. Hello from nested class");
+		}
+	}
+}
+
+// 2. NestedClass static block executed
+// 3. Hello from nested class
+public class Main {
+	public static void main(String[] args) {
+		NestedClass.sayHello();
+	}
+}
+```
+
+## final
+

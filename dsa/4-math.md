@@ -318,4 +318,76 @@ public int sqrtNewtonRaphson(int x) {
 }
 ```
 
-## Eratosthenes Sieve
+## Eratosthenes Sieve, LC 204 Count Primes
+
+```java
+/*
+Given an integer n, return the number of prime numbers that are strictly less than n.
+
+Input: n = 10
+Output: 4
+Explanation: There are 4 prime numbers less than 10, they are 2, 3, 5, 7.
+
+Remember the 3 Optimisations
+**/
+
+public int countPrimes(int n) {
+	if(n < 2)
+		return 0;
+	boolean[] prime = new boolean[n+1];
+	Arrays.fill(prime, true);
+	prime[0] = false; 
+	prime[1] = false;
+	for(int i = 2; i*i <= n; i++) { // i*i is also a good optimisation
+		if (!prime[i]) //good optimization
+	        continue;
+		for(int j = i*i; j <= n; j+= i) //i*i is a good optimization
+			prime[j] = false;
+	}
+		
+	int ctr=0;
+	//<= removed, as question asked for strictly less than n 
+	for(int i = 2; i < n; i++) {
+		if(prime[i])
+			ctr++;
+	}
+	return ctr;
+    }
+```
+
+### Horner's Rule, LC 171 Excel Sheet Column Number
+
+```java 
+/**
+Given a string columnTitle that represents the column title as appears in an Excel sheet, return its corresponding column number.
+
+For example:
+
+A -> 1
+B -> 2
+C -> 3
+...
+Z -> 26
+AA -> 27
+AB -> 28 
+...
+
+Optimisation : Here Horner's rule can be applied
+ABC = 1*26^2 + 2*26*1 + 3
+
+Instead, of using Math.pow
+res = 0
+res = 26*res+ 1 = 26*0+ 1
+res = 26*res + 2 = 26^1*1 + 2
+res = 26*res + 3 = 26^2*1 + 26^1*2 + 3
+**/
+
+ public int titleToNumber(String columnTitle) {
+		int result = 0;
+		for(int i = 0; i < columnTitle.length(); i++) {
+			result = result*26 + columnTitle.charAt(i)-64; //far better than Math.pow
+		}
+		return result;
+    }
+
+```
