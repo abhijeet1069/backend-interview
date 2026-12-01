@@ -355,7 +355,7 @@ public int countPrimes(int n) {
     }
 ```
 
-### Horner's Rule, LC 171 Excel Sheet Column Number
+## Horner's Rule, LC 171 Excel Sheet Column Number
 
 ```java 
 /**
@@ -389,5 +389,44 @@ res = 26*res + 3 = 26^2*1 + 26^1*2 + 3
 		}
 		return result;
     }
+
+```
+
+## Coin change greedy algorithm, LC 12 Integer to Roman
+
+```java
+/**
+Given an integer, convert it to a Roman numeral.
+
+Input: num = 3749
+
+Output: "MMMDCCXLIX"
+
+Explanation:
+
+3000 = MMM as 1000 (M) + 1000 (M) + 1000 (M)
+ 700 = DCC as 500 (D) + 100 (C) + 100 (C)
+  40 = XL as 10 (X) less of 50 (L)
+   9 = IX as 1 (I) less of 10 (X)
+Note: 49 is not 1 (I) less of 50 (L) because the conversion is based on decimal places
+**/
+
+// a beautiful greedy based approach, similar to coin change problem
+public String intToRoman(int num) {
+	int[] val = {1000,900,500,400,100,90,50,40,10,9,5,4,1};
+	String[] roman = {"M","CM","D","CD","C","XC","L","XL","X","IX","V","IV","I"};
+		
+	int curr = 0;
+	StringBuilder sb = new StringBuilder();
+	while(num != 0 ) {
+		if(num >= val[curr]) {
+			sb.append(roman[curr]);
+			num -= val[curr];
+		}
+		else
+			curr++;
+	}
+	return sb.toString();
+}
 
 ```

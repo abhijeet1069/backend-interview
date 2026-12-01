@@ -26,14 +26,13 @@
 - [ ] LC 1094: Car Pooling
 - [ ] LC 2381: Shifting Letters II 
     
-
 ### Sliding Window
 
 - [x] LC 643: Maximum Average Subarray I
-- [x] LC 3:  Longest Substring Without Repeating Characters
-- [x] LC 424:  Longest Repeating Character Replacement
+- [x] LC 3: Longest Substring Without Repeating Characters
+- [x] LC 424: Longest Repeating Character Replacement
 - [x] LC 567: Permutation in String
-- [x] LC 438:  Find All Anagrams in a String
+- [x] LC 438: Find All Anagrams in a String
 - [x] LC 209: Minimum Size Subarray Sum
 - [x] LC 76: Minimum Window Substring
 - [x] LC 239: Sliding Window Maximum
@@ -48,14 +47,14 @@
 - [x] LC 69: Sqrt(x)
 - [x] LC 204: Count Primes
 - [x] LC 171: Excel Sheet Column Number
-- [ ] LC 12: Integer to Roman
+- [x] LC 12: Integer to Roman
 - [ ] LC 13: Roman to Integer
 
 Also practice implementing:
 - [ ] GCD / Euclid's algorithm
 - [ ] LCM
-- [ ] Sieve of Eratosthenes
-- [ ] Fast exponentiation
+- [x] Sieve of Eratosthenes
+- [x] Fast exponentiation
 - [ ] Modular arithmetic
 - [ ] Prime factorization
 
