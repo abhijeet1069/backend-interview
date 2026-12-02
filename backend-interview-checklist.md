@@ -53,7 +53,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [x] Constructors
 - [x] `this`
 - [x] `static`
-- [ ] `final`
+- [x] `final`
 - [ ] Access modifiers
 - [ ] Encapsulation
 - [ ] Inheritance
