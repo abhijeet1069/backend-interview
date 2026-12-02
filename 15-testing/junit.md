@@ -23,15 +23,24 @@ to verify they work exactly as expected.
 ### CSV source
 
 ```java
+import static org.junit.jupiter.api.Assertions.*;
 
-    @ParameterizedTest
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
+
+class HappyNumberTest {
+
+	@ParameterizedTest
     @CsvSource({
-            "hello world, 11",
-            "JUnit 5, 7"
+            "19, true",
+            "2, false"
     })
-    void calculateStringLength(String str, int expectedLength){
-        assertEquals(expectedLength,str.length());
-    }
+	void testIsHappy(int num, boolean isHappy) {
+		assertEquals(isHappy, new HappyNumber().isHappy(num));
+	}
+
+}
+
 ```
 
 ### Method source

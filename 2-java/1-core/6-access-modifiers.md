@@ -1,10 +1,8 @@
-# Core Java 2
-
-## Access modifiers
+# Access modifiers
 
 In Java, access modifiers control the visibility and accessibility of classes
 
-### private
+## private
 
 Accessible only within the declaring class
 
@@ -23,7 +21,7 @@ class Employee {
 }
 ```
 
-### default (package-private)
+## default (package-private)
 
 When you don't specify an access modifier, Java uses default access
 
@@ -45,6 +43,6 @@ class Test {
 }
 ```
 
-### protected
+## protected
 
-### public
+## public
