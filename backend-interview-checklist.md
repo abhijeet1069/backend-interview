@@ -43,7 +43,161 @@ Should take 6-9 months to complete, So by June 27 start applying.
 24. [ ] System design mock interviews
 25. [ ] Company-specific preparation
 
-## Java ⭐⭐⭐⭐⭐
+## 1. DSA
+
+### Foundations
+
+- [x] Big-O
+- [x] Big-Theta
+- [x] Big-Omega
+- [x] Time complexity
+- [x] Space complexity
+- [x] Recursion
+- [x] Iteration vs recursion
+- [x] Call stack
+- [ ] Math / Number theory
+- [ ] Bit manipulation
+
+### Arrays & Strings
+
+- [x] Array traversal
+- [x] Prefix sums
+- [ ] Difference arrays
+- [x] Kadane's algorithm
+- [x] Two pointers
+- [x] Sliding window
+- [ ] Sorting
+- [x] String manipulation
+- [x] Frequency counting
+- [ ] Hashing
+
+### Hashing
+
+- [ ] HashMap
+- [ ] HashSet
+- [ ] Frequency maps
+- [ ] Hash collisions
+- [ ] Custom hashing
+- [ ] `equals()` + `hashCode()`
+
+### Linked Lists
+
+- [ ] Singly linked list
+- [ ] Doubly linked list
+- [ ] Fast/slow pointers
+- [ ] Reversal
+- [ ] Cycle detection
+- [ ] Merging
+- [ ] Intersection
+
+### Stack / Queue
+
+- [ ] Stack
+- [ ] Queue
+- [ ] Deque
+- [ ] Monotonic stack
+- [ ] Monotonic queue
+- [ ] Expression problems
+
+### Binary Search
+
+- [ ] Standard binary search
+- [ ] First/last occurrence
+- [ ] Search on answer
+- [ ] Rotated arrays
+- [ ] Binary search over ranges
+
+### Trees
+
+- [ ] Binary trees
+- [ ] BST
+- [ ] DFS
+- [ ] BFS
+- [ ] Preorder
+- [ ] Inorder
+- [ ] Postorder
+- [ ] Level-order
+- [ ] Tree height/depth
+- [ ] Path problems
+- [ ] Lowest common ancestor
+- [ ] Balanced trees
+- [ ] Serialization/deserialization
+
+### Heap / Priority Queue
+
+- [ ] Min heap
+- [ ] Max heap
+- [ ] PriorityQueue
+- [ ] Top-K
+- [ ] K-way merge
+- [ ] Median problems
+
+### Backtracking
+
+- [ ] Subsets
+- [ ] Permutations
+- [ ] Combinations
+- [ ] N-Queens
+- [ ] Constraint problems
+- [ ] Decision trees
+- [ ] Pruning
+
+### Graphs
+
+- [ ] Graph representation
+- [ ] BFS
+- [ ] DFS
+- [ ] Connected components
+- [ ] Cycle detection
+- [ ] Topological sorting
+- [ ] DAG
+- [ ] Shortest path
+- [ ] Dijkstra
+- [ ] Bellman-Ford
+- [ ] Union-Find / DSU
+- [ ] Minimum spanning tree
+- [ ] Kruskal
+- [ ] Prim
+- [ ] Bipartite graphs
+
+### Greedy
+
+- [ ] Interval scheduling
+- [ ] Activity selection
+- [ ] Sorting + greedy
+- [ ] Exchange arguments
+- [ ] Heap-based greedy
+
+### Dynamic Programming
+
+- [ ] 1D DP
+- [ ] 2D DP
+- [ ] Knapsack
+- [ ] Subsequence problems
+- [ ] Grid DP
+- [ ] Partition problems
+- [ ] State definition
+- [ ] Transition
+- [ ] Memoization
+- [ ] Tabulation
+- [ ] Space optimization
+
+### Advanced / Lower Priority
+
+- [ ] Trie
+- [ ] Segment tree
+- [ ] Fenwick tree
+- [ ] Bitmask DP
+- [ ] Advanced graph algorithms
+
+Understand:
+- Time complexity
+- Space complexity
+- Stability
+- In-place vs out-of-place
+- Best/average/worst case
+
+## 2. Java ⭐⭐⭐⭐⭐
 
 ### Core Java
 
@@ -139,7 +293,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Parallel streams
 - [ ] Optional
 
-## Java Concurrency ⭐⭐⭐⭐⭐
+## 3. Java Concurrency ⭐⭐⭐⭐⭐
 
 - [ ] Process vs thread
 - [ ] Thread lifecycle
@@ -173,7 +327,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Atomicity
 - [ ] Immutability
 
-## JVM ⭐⭐⭐⭐
+## 4. JVM ⭐⭐⭐⭐
 
 - [ ] JVM architecture
 - [ ] Class loading
@@ -197,7 +351,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Execution Pipeline
 
 
-## Spring Framework ⭐⭐⭐⭐⭐
+## 5. Spring Framework ⭐⭐⭐⭐⭐
 
 ### Spring Core
 
@@ -248,7 +402,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Cross-cutting concerns
 
 
-## Spring Boot Fundamentals ⭐⭐⭐⭐⭐
+## 6. Spring Boot Fundamentals ⭐⭐⭐⭐⭐
 
 - [ ] Auto-configuration
 - [ ] Starters
@@ -296,7 +450,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] `@ControllerAdvice`
 - [ ] `@ExceptionHandler`
 
-## Spring Data / Hibernate / JPA ⭐⭐⭐⭐⭐
+## 7. Spring Data / Hibernate / JPA ⭐⭐⭐⭐⭐
 
 ### JPA
 
@@ -342,7 +496,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Read-only transactions
 - [ ] Proxy limitations
 
-## SQL ⭐⭐⭐⭐⭐
+## 8. SQL ⭐⭐⭐⭐⭐
 
 ### SQL Fundamentals
 
@@ -392,7 +546,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Query plans
 - [ ] `EXPLAIN`
 
-## DBMS ⭐⭐⭐⭐
+## 9. DBMS ⭐⭐⭐⭐
 
 ### Transactions
 
@@ -439,7 +593,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Partitioning
 
 
-## System Design ⭐⭐⭐⭐⭐
+## 10. System Design ⭐⭐⭐⭐⭐
 
 ### Fundamentals
 
@@ -519,7 +673,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Ride sharing
 - [ ] Logging system
 
-## Microservices ⭐⭐⭐⭐⭐
+## 11. Microservices ⭐⭐⭐⭐⭐
 
 - [ ] Microservice principles
 - [ ] Service boundaries
@@ -544,7 +698,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Idempotency
 - [ ] Distributed tracing
 
-## Security ⭐⭐⭐⭐⭐
+## 12. Security ⭐⭐⭐⭐⭐
 
 ### Web Security
 
@@ -579,7 +733,7 @@ Should take 6-9 months to complete, So by June 27 start applying.
 - [ ] Roles
 - [ ] Authorities
 
-## Networking ⭐⭐⭐⭐
+## 13. Networking ⭐⭐⭐⭐
 
 Understand what happens when:
 
@@ -623,7 +777,7 @@ Spring Boot
 
 ---
 
-## Operating Systems ⭐⭐⭐
+## 14. Operating Systems ⭐⭐⭐
 
 - [ ] Process
 - [ ] Thread
@@ -643,7 +797,7 @@ Spring Boot
 - [ ] Kernel mode
 - [ ] User mode
 
-## Testing ⭐⭐⭐⭐
+## 15. Testing ⭐⭐⭐⭐
 
 ### Unit Testing
 
@@ -677,7 +831,7 @@ Spring Boot
 - [ ] Test data
 - [ ] Contract testing
 
-## Docker / Containers ⭐⭐⭐⭐
+## 16. Docker / Containers ⭐⭐⭐⭐
 
 - [ ] Images
 - [ ] Containers
@@ -693,7 +847,7 @@ Spring Boot
 - [ ] Image registries
 
 
-## Kubernetes ⭐⭐⭐
+## 17. Kubernetes ⭐⭐⭐
 
 - [ ] Pod
 - [ ] Deployment
@@ -726,7 +880,7 @@ Pick one cloud platform and understand the fundamentals.
 - [ ] Monitoring
 - [ ] Secrets / configuration
 
-## Git ⭐⭐⭐⭐
+## 19. Git ⭐⭐⭐⭐
 
 - [ ] clone
 - [ ] add
@@ -748,7 +902,7 @@ Pick one cloud platform and understand the fundamentals.
 - [ ] Recovering from mistakes
 
 
-## Build Tools ⭐⭐⭐
+## 20. Build Tools ⭐⭐⭐
 
 ### Maven
 
@@ -769,7 +923,7 @@ Pick one cloud platform and understand the fundamentals.
 - [ ] Repositories
 
 
-## Linux ⭐⭐⭐
+## 21. Linux ⭐⭐⭐
 
 - [ ] Filesystem
 - [ ] Permissions
@@ -790,7 +944,7 @@ Pick one cloud platform and understand the fundamentals.
 - [ ] systemd basics
 - [ ] Shell scripting basics
 
-## Observability ⭐⭐⭐⭐
+## 22. Observability ⭐⭐⭐⭐
 
 - [ ] Logging
 - [ ] Metrics
@@ -847,7 +1001,7 @@ Use real experiences wherever possible.
 
 ---
 
-## Resume / Project Deep Dive ⭐⭐⭐⭐⭐
+## 24. Resume / Project Deep Dive ⭐⭐⭐⭐⭐
 
 Anything on your resume can become an interview question.
 
@@ -869,7 +1023,7 @@ For every project or technology, be able to answer:
 
 ---
 
-## Interview-Specific Skills ⭐⭐⭐⭐⭐
+## 25. Interview-Specific Skills ⭐⭐⭐⭐⭐
 
 ### DSA Interview
 
