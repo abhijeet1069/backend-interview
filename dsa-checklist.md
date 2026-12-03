@@ -48,7 +48,7 @@
 - [x] LC 204: Count Primes
 - [x] LC 171: Excel Sheet Column Number
 - [x] LC 12: Integer to Roman
-- [ ] LC 13: Roman to Integer
+- [x] LC 13: Roman to Integer
 
 Also practice implementing:
 - [ ] GCD / Euclid's algorithm
