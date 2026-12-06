@@ -45,4 +45,44 @@ class Test {
 
 ## protected
 
+Accessible
+- Within same package
+- In subclasses, even if they are in different packages
+
+```java
+package company;
+
+public class Employee {
+    protected int salary = 50000;
+}
+
+package other;
+
+import company.Employee;
+
+class Manager extends Employee {
+    void display() {
+        System.out.println(salary); // Allowed
+    }
+}
+```
+
 ## public
+
+Accessible from anywhere, provided the declaring class itself is accessible.
+
+```java
+public class Employee {
+    public int salary = 50000;
+
+    public void display() {
+        System.out.println(salary);
+    }
+}
+```
+
+## Important rules
+
+- You cannot make a top-level class private or protected
+- An overriding method can maintain or widen visibility, but cannot reduce it
+- Constructors can have all four access modifiers

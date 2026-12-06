@@ -208,11 +208,11 @@ Understand:
 - [x] `this`
 - [x] `static`
 - [x] `final`
-- [ ] Access modifiers
-- [ ] Encapsulation
-- [ ] Inheritance
-- [ ] Polymorphism
-- [ ] Abstraction
+- [x] Access modifiers
+- [x] Encapsulation
+- [x] Inheritance
+- [x] Polymorphism
+- [x] Abstraction
 - [ ] Interfaces
 - [ ] Abstract classes
 - [ ] Composition vs inheritance
