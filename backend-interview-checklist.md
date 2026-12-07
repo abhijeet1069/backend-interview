@@ -213,8 +213,8 @@ Understand:
 - [x] Inheritance
 - [x] Polymorphism
 - [x] Abstraction
-- [ ] Interfaces
-- [ ] Abstract classes
+- [x] Interfaces
+- [x] Abstract classes
 - [ ] Composition vs inheritance
 - [ ] Method overloading
 - [ ] Method overriding
