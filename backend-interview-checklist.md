@@ -215,10 +215,10 @@ Understand:
 - [x] Abstraction
 - [x] Interfaces
 - [x] Abstract classes
-- [ ] Composition vs inheritance
-- [ ] Method overloading
-- [ ] Method overriding
-- [ ] `Object` class
+- [x] Composition vs inheritance
+- [x] Method overloading
+- [x] Method overriding
+- [x] `Object` class
 
 ### Strings
 
