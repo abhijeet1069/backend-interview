@@ -51,12 +51,12 @@
 - [x] LC 13: Roman to Integer
 
 Also practice implementing:
-- [ ] GCD / Euclid's algorithm
-- [ ] LCM
+- [x] GCD / Euclid's algorithm
+- [x] LCM
 - [x] Sieve of Eratosthenes
 - [x] Fast exponentiation
-- [ ] Modular arithmetic
-- [ ] Prime factorization
+- [x] Modular arithmetic
+- [x] Prime factorization
 
 ### Bit Manipulation
 

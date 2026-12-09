@@ -222,7 +222,7 @@ Understand:
 
 ### Strings
 
-- [ ] String immutability
+- [x] String immutability
 - [ ] String pool
 - [ ] StringBuilder
 - [ ] StringBuffer

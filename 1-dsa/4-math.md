@@ -262,6 +262,23 @@ public double myPow(double x, int n) {
 	}
 	return n < 0 ? 1.0/res : res;
 }
+
+// modular exponentiation
+public static long modPow(long base, long exp, long mod) {
+    long result = 1;
+    base %= mod;
+
+    while (exp > 0) {
+        if (exp % 2 == 1) {
+            result = (result * base) % mod;
+        }
+
+        base = (base * base) % mod;
+        exp /= 2;
+    }
+
+    return result;
+}
 ```
 
 ## Binary Search, LC 69 Sqrt(x)
@@ -493,4 +510,112 @@ class RomanToInteger {
     }
 }
 
+```
+
+## GCD
+
+The Greatest Common Divisor(GCD) of two integers is the largest positive integer that divides
+both numbers without leaving a remainder.
+
+Euclid's Algorithm : gcd(a,b) = gcd(b, a mod b)
+
+```java
+// O(log(min(a,b)))
+public static int gcd(int a, int b){
+	while(b != 0){
+		int r = a%b;
+		a = b;
+		b = r;
+	}
+	return a;
+}
+// LCM(a,b) * GCD(a,b) = |a x b|
+```
+
+## Modular Arithmetic
+
+Modular arithmetic is often described as clock arithmetic. It deals with remainders after
+division.
+
+Suppose we divide 17 by 5,
+17 = 5 x 3 + 2
+We write, 17 mod 5 = 2
+Or, 17 ≡ 2 (mod 5)
+
+### Congruence
+
+Two integers a and b are conguent modulo m if their difference is divisible by m
+ If a ≡ b (mod m)
+ m | (a-b)
+
+ Think of all integers as belonging to remainder groups.
+
+ For modulo 5, the groups are:
+ - Remainder 0 : ...,-10,-5,0,5,10,15,...
+ - Remainder 1 : ...,-9,-4,1,6,11,16,...
+ - Remainder 2 : ...,-8,-3,2,7,12,17,...
+ - Remainder 3 : ...,-7,-2,3,8,13,18,...
+ - Remainder 4 : ...,-6,-1,4,9,14,19,,...
+
+ ### Rules of modular arithmetic
+
+ You can reduce numbers modulo m at intermediate steps rather than working with enormous
+ numbers.
+
+ - Addition : (a+c)mod m = ((a mod m) + (c mod m)) mod m
+ - Subtraction : (a-c)mod m = ((a mod m) - (c mod m)) mod m
+ - Multiplication : (a*c)mod m = ((a mod m) * (c mod m)) mod m
+ - Exponentiation : (a^n)mod m = ((a mod m) ^ n) mod m
+
+ ### Modular arithmetic in Java
+
+ Java provides the % operator for reaminder.
+
+
+ ```java
+System.out.println(17 % 5);  // 2
+System.out.println(23 % 10); // 3
+
+//Java preserves the sign of the dividend
+System.out.println(-17 % 5); // -2
+
+// mathematical modulo
+System.out.println(Math.floorMod(-17, 5)); // 3
+ ```
+
+### Modular inverse
+
+In modular arithmetic, the inverse of a modulo m is a number x satisfying:
+ax ≡ 1 (mod m)
+
+Suppose we need to find inverse of 3 modulo 7,
+We need, 3x ≡ 1 (mod 7)
+
+3*5 ≡ 1 (mod 7)
+
+A modular inverse only exists iff, gcd(a,m) ≡ 1
+
+## Prime factorization
+
+Prime factorization is the process of expressing a postive integer
+as a product of prime numbers.For ex, 60 = 2 x 2 x 3 x 5
+
+This is also called the Fundamental Theorem of Arithmetic : every integer greater than 1 can be expressed
+uniquely as a product of primes.
+
+A prime number is a positive integer greater than 1 that has exactly two positive divisors: 1 and itself.
+
+```java
+public static void primeFactorization(int n) {
+    for (int i = 2; i <= n / i; i++) {
+        while (n % i == 0) {
+            System.out.println(i);
+            n /= i;
+        }
+    }
+
+    if (n > 1) {
+        System.out.println(n);
+    }
+}
 ```
