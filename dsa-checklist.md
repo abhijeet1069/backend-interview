@@ -2,7 +2,7 @@
 
 ## Leetcode Problems
 
-### Arrays & Two Pointers
+### 2. Arrays & Two Pointers
 
 - [x] LC 1: Two Sum
 - [x] LC 167: Two Sum II - Input Array Is Sorted
@@ -26,7 +26,7 @@
 - [ ] LC 1094: Car Pooling
 - [ ] LC 2381: Shifting Letters II 
     
-### Sliding Window
+### 3. Sliding Window
 
 - [x] LC 643: Maximum Average Subarray I
 - [x] LC 3: Longest Substring Without Repeating Characters
@@ -37,7 +37,7 @@
 - [x] LC 76: Minimum Window Substring
 - [x] LC 239: Sliding Window Maximum
 
-### Math / Number Theory
+### 4. Math / Number Theory
 
 - [x] LC 412: Fizz Buzz
 - [x] LC 9: Palindrome Number
@@ -58,7 +58,7 @@ Also practice implementing:
 - [x] Modular arithmetic
 - [x] Prime factorization
 
-### Bit Manipulation
+### 5. Bit Manipulation
 
 - [ ] LC 136: Single Number
 - [ ] LC 191: Number of 1 Bits
@@ -69,7 +69,7 @@ Also practice implementing:
 - [ ] LC 231: Power of Two
 - [ ] LC 78: Subsets
 
-### Hashing
+### 6. Hashing
 
 - [ ] 27. Two Sum — LC 1
 - [ ] 28. Group Anagrams — LC 49
@@ -82,7 +82,7 @@ Also practice implementing:
 - [ ] 35. Longest Substring Without Repeating Characters — LC 3
 
 
-### Strings
+### 7. Strings
 
 - [ ] 36. Valid Palindrome — LC 125
 - [ ] 37. Valid Anagram — LC 242
@@ -95,7 +95,7 @@ Also practice implementing:
 - [ ] 44. Compare Version Numbers — LC 165
 
 
-### Linked Lists
+### 8. Linked Lists
 
 - [ ] 45. Reverse Linked List — LC 206
 - [ ] 46. Merge Two Sorted Lists — LC 21
@@ -109,7 +109,7 @@ Also practice implementing:
 - [ ] 54. Merge K Sorted Lists — LC 23
 - [ ] 55. Reverse Nodes in k-Group — LC 25
 
-### Stack & Queue
+### 9. Stack & Queue
 
 - [ ] 56. Valid Parentheses — LC 20
 - [ ] 57. Min Stack — LC 155
@@ -124,7 +124,7 @@ Also practice implementing:
 - [ ] 66. Decode String — LC 394
 
 
-### Binary Search
+### 10. Binary Search
 
 - [ ] 67. Binary Search — LC 704
 - [ ] 68. Search Insert Position — LC 35
@@ -139,7 +139,7 @@ Also practice implementing:
 - [ ] 77. Find Peak Element — LC 162
 - [ ] 78. Median of Two Sorted Arrays — LC 4
 
-### Recursion
+### 11. Recursion
 
 - [ ] 79. Fibonacci Number — LC 509
 - [ ] 80. Power of Two — LC 231
@@ -150,7 +150,7 @@ Also practice implementing:
 - [ ] 85. Subtree of Another Tree — LC 572
 
 
-### Binary Trees
+### 12. Binary Trees
 
 - [ ] 86. Maximum Depth of Binary Tree — LC 104
 - [ ] 87. Invert Binary Tree — LC 226
@@ -171,7 +171,7 @@ Also practice implementing:
 - [ ] 102. Construct Binary Tree from Preorder and Inorder Traversal — LC 105
 - [ ] 103. Serialize and Deserialize Binary Tree — LC 297
 
-### Heap / Priority Queue
+### 13. Heap / Priority Queue
 
 - [ ] 104. Kth Largest Element in an Array — LC 215
 - [ ] 105. Last Stone Weight — LC 1046
@@ -182,7 +182,7 @@ Also practice implementing:
 - [ ] 110. Merge K Sorted Lists — LC 23
 - [ ] 111. Task Scheduler — LC 621
 
-### Backtracking
+### 14. Backtracking
 
 Understand the generic model before solving these.
 
@@ -200,7 +200,7 @@ Understand the generic model before solving these.
 - [ ] 123. Restore IP Addresses — LC 93
 
 
-### Graphs — BFS / DFS
+### 15. Graphs — BFS / DFS
 
 - [ ] 124. Number of Islands — LC 200
 - [ ] 125. Max Area of Island — LC 695
@@ -215,14 +215,14 @@ Understand the generic model before solving these.
 - [ ] 134. Number of Connected Components in an Undirected Graph — LC 323
 - [ ] 135. Word Ladder — LC 127
 
-### Graphs — Topological Sort
+### 16. Graphs — Topological Sort
 
 - [ ] 136. Course Schedule — LC 207
 - [ ] 137. Course Schedule II — LC 210
 - [ ] 138. Alien Dictionary — LC 269
 - [ ] 139. Parallel Courses — LC 1136
 
-### Union-Find / DSU
+### 17. Union-Find / DSU
 
 - [ ] 140. Number of Connected Components in an Undirected Graph — LC 323
 - [ ] 141. Redundant Connection — LC 684
@@ -230,7 +230,7 @@ Understand the generic model before solving these.
 - [ ] 143. Number of Provinces — LC 547
 - [ ] 144. Most Stones Removed with Same Row or Column — LC 947
 
-### Shortest Path
+### 18. Shortest Path
 
 - [ ] 145. Network Delay Time — LC 743
 - [ ] 146. Cheapest Flights Within K Stops — LC 787
@@ -239,7 +239,7 @@ Understand the generic model before solving these.
 - [ ] 149. Shortest Path in Binary Matrix — LC 1091
 
 
-### Greedy
+### 19. Greedy
 
 - [ ] 150. Maximum Subarray — LC 53
 - [ ] 151. Jump Game — LC 55
@@ -253,7 +253,7 @@ Understand the generic model before solving these.
 - [ ] 159. Assign Cookies — LC 455
 - [ ] 160. Task Scheduler — LC 621
 
-### Dynamic Programming — 1D
+### 20. Dynamic Programming — 1D
 
 - [ ] 161. Climbing Stairs — LC 70
 - [ ] 162. Min Cost Climbing Stairs — LC 746
@@ -267,7 +267,7 @@ Understand the generic model before solving these.
 - [ ] 170. Partition Equal Subset Sum — LC 416
 
 
-### Dynamic Programming — 2D
+### 21. Dynamic Programming — 2D
 
 - [ ] 171. Unique Paths — LC 62
 - [ ] 172. Unique Paths II — LC 63
@@ -281,7 +281,7 @@ Understand the generic model before solving these.
 - [ ] 180. Regular Expression Matching — LC 10
 
 
-### Intervals
+### 22. Intervals
 
 - [ ] 181. Merge Intervals — LC 56
 - [ ] 182. Insert Interval — LC 57
@@ -291,7 +291,7 @@ Understand the generic model before solving these.
 - [ ] 186. Minimum Number of Arrows to Burst Balloons — LC 452
 - [ ] 187. Employee Free Time — LC 759
 
-### Trie
+### 23. Trie
 
 - [ ] 196. Implement Trie (Prefix Tree) — LC 208
 - [ ] 197. Design Add and Search Words Data Structure — LC 211
@@ -299,7 +299,7 @@ Understand the generic model before solving these.
 - [ ] 199. Replace Words — LC 648
 - [ ] 200. Longest Word in Dictionary — LC 720
 
-### Advanced Data Structures
+### 24. Advanced Data Structures
 
 These are lower priority for most Java/Spring backend interviews.
 
