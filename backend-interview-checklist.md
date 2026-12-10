@@ -223,10 +223,10 @@ Understand:
 ### Strings
 
 - [x] String immutability
-- [ ] String pool
-- [ ] StringBuilder
-- [ ] StringBuffer
-- [ ] `==` vs `.equals()`
+- [x] String pool
+- [x] StringBuilder
+- [x] StringBuffer
+- [x] `==` vs `.equals()`
 
 ### Collections
 
