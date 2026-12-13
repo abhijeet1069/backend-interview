@@ -3,7 +3,7 @@
 I am noticing that Leetcode is all about finding patterns. And read questions in between
 the lines. Purposefully, it will make you deviate. 
 
-## LC 1 Two Sum
+## HashMap application, LC 1 Two Sum
 
 ```java
 /**
@@ -28,7 +28,7 @@ public int[] twoSum(int[] nums, int target) {
         return new int[]{};
     }
 ```
-## LC 167 Two Sum II - Input Array Is Sorted
+## Property of sorted array, LC 167 Two Sum II - Input Array Is Sorted
 
 ```java
 /**
@@ -94,7 +94,7 @@ public int maxProfit(int[] prices) {
 }
 ```
 
-## LC 217 Contains Duplicate
+## HashSet application, LC 217 Contains Duplicate
 
 First intuition is to use a HashMap and check count, but its a wrong abstraction. 
 Used a HashSet and running time reduced to half. If you read carefully, this problem 
@@ -227,7 +227,7 @@ public int maxProduct(int[] nums) {
     }	
 ```
 
-## LC 88 Merge Sorted Array
+## Merging sorted array, LC 88 Merge Sorted Array
 
 ```java
 /**
@@ -636,5 +636,112 @@ public int majorityElement(int[] nums) {
             count--; //cancel the opposing votes
         }
     return candidate;
+    }
+```
+
+## Difference arrays and prefix sum ,LC 1109 Corporate Flight Bookings
+
+The difference array method is great for doing range queries, as we can save ourselves from doing
+anything over and over again.
+
+```java
+
+/*
+There are n flights that are labeled from 1 to n.
+
+You are given an array of flight bookings bookings, where bookings[i] = [firsti, lasti, seatsi] 
+represents a booking for flights firsti through lasti (inclusive) with seatsi seats reserved for 
+each flight in the range.
+
+Return an array answer of length n, where answer[i] is the total number of seats reserved for 
+flight i.
+
+Example 1:
+Input: bookings = [[1,2,10],[2,3,20],[2,5,25]], n = 5
+Output: [10,55,45,25,25]
+Explanation:
+Flight labels:        1   2   3   4   5
+Booking 1 reserved:  10  10
+Booking 2 reserved:      20  20
+Booking 3 reserved:      25  25  25  25
+Total seats:         10  55  45  25  25
+Hence, answer = [10,55,45,25,25]
+**/
+
+public int[] corpFlightBookings(int[][] bookings, int n) {
+
+    int[] res = new int[n];
+
+    for (int[] booking : bookings) {
+
+        int start = booking[0] - 1;
+        int end = booking[1] - 1;
+        int seats = booking[2];
+
+        res[start] += seats;
+
+        if (end + 1 < n) {
+            res[end + 1] -= seats;
+        }
+    }
+
+    for (int i = 1; i < n; i++) {
+        res[i] += res[i - 1]; //prefix sum including oneself
+    }
+
+    return res;
+}
+
+```
+
+## Difference arrays LC 1094 Car Pooling
+
+```java
+/*
+You are given the integer capacity and an array trips where trips[i] = [numPassengersi, fromi, toi] 
+indicates that the ith trip has numPassengersi passengers and the locations to pick them up and drop 
+them off are fromi and toi respectively. The locations are given as the number of kilometers due east
+ from the car's initial location.
+
+ Passengers are dropped off before new passengers are picked up at the same location. At every point 
+ along the route, the total number of passengers in the car must not exceed capacity.
+
+Return true if it is possible to pick up and drop off all passengers for all the given trips, or false 
+otherwise.
+
+Example 1: 
+Input: trips = [[2,1,5],[3,3,7]], capacity = 4
+Output: false
+Explanation:
+At kilometer 1, 2 passengers are picked up, so the car holds 2.
+At kilometer 3, 3 more are picked up, so the car holds 5.
+Since 5 > capacity = 4, the trips cannot all be completed.
+**/
+
+public boolean carPooling(int[][] trips, int capacity) {
+		int lastStop = 0;
+	    for (int[] trip : trips) {
+	        lastStop = Math.max(lastStop, trip[2]);
+	    }
+	    
+	    int[] currSize = new int[lastStop + 1];
+        
+        for(int[] trip : trips) {
+        	int numPass = trip[0];
+        	int from = trip[1];
+        	int to = trip[2]; //and end of trip current passengers will de-board
+        	
+        	currSize[from] += numPass;
+        	currSize[to] -= numPass;
+        }
+        
+        int passengers = 0;
+        for(int i = 0; i <= lastStop; i++) {
+        	passengers += currSize[i];
+        	//at any moment number of passengers in car should not exceed capacity
+        	if(passengers > capacity) 
+        		return false;
+        }
+        return true;
     }
 ```

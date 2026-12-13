@@ -22,8 +22,8 @@
 - [x] LC 75: Sort Colors
 - [x] LC 189: Rotate Array
 - [x] LC 169: Majority Element
-- [ ] LC 1109: Corporate Flight Bookings 
-- [ ] LC 1094: Car Pooling
+- [x] LC 1109: Corporate Flight Bookings 
+- [x] LC 1094: Car Pooling
 - [ ] LC 2381: Shifting Letters II 
     
 ### 3. Sliding Window
