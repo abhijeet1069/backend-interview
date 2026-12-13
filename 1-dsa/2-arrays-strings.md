@@ -719,29 +719,77 @@ Since 5 > capacity = 4, the trips cannot all be completed.
 **/
 
 public boolean carPooling(int[][] trips, int capacity) {
-		int lastStop = 0;
-	    for (int[] trip : trips) {
-	        lastStop = Math.max(lastStop, trip[2]);
-	    }
+	int lastStop = 0;
+	for (int[] trip : trips) {
+	    lastStop = Math.max(lastStop, trip[2]);
+	}
 	    
-	    int[] currSize = new int[lastStop + 1];
+	int[] currSize = new int[lastStop + 1];
         
-        for(int[] trip : trips) {
-        	int numPass = trip[0];
-        	int from = trip[1];
-        	int to = trip[2]; //and end of trip current passengers will de-board
+    for(int[] trip : trips) {
+        int numPass = trip[0];
+        int from = trip[1];
+        int to = trip[2]; //and end of trip current passengers will de-board
         	
-        	currSize[from] += numPass;
-        	currSize[to] -= numPass;
-        }
-        
-        int passengers = 0;
-        for(int i = 0; i <= lastStop; i++) {
-        	passengers += currSize[i];
-        	//at any moment number of passengers in car should not exceed capacity
-        	if(passengers > capacity) 
-        		return false;
-        }
-        return true;
+        currSize[from] += numPass;
+        currSize[to] -= numPass;
     }
+        
+    int passengers = 0;
+    for(int i = 0; i <= lastStop; i++) {
+        passengers += currSize[i];
+        //at any moment number of passengers in car should not exceed capacity
+        if(passengers > capacity) 
+        	return false;
+    }
+    return true;
+}
+```
+
+## Difference arrays, LC 2381 Shifting Letters II
+
+Especially check rotate(), and check floorMod() function
+
+```java
+/**
+You are given a string s of lowercase English letters and a 2D integer array shifts where 
+shifts[i] = [starti, endi, directioni]. For every i, shift the characters in s from the 
+index starti to the index endi (inclusive) forward if directioni = 1, or shift the 
+characters backward if directioni = 0.
+
+Example 1:
+Input: s = "abc", shifts = [[0,1,0],[1,2,1],[0,2,1]]
+Output: "ace"
+Explanation: Firstly, shift the characters from index 0 to index 1 backward. Now s = "zac".
+Secondly, shift the characters from index 1 to index 2 forward. Now s = "zbd".
+Finally, shift the characters from index 0 to index 2 forward. Now s = "ace".
+ * 
+*/
+
+public String shiftingLetters(String s, int[][] shifts) {
+    int len = s.length();
+	int[] combineShift = new int[len];
+	for(int[] shift : shifts) {
+        int start = shift[0];
+        int end = shift[1];
+        int dir = shift[2] == 0 ? -1 : 1;
+        	
+        combineShift[start] += dir;
+        if(end+1 < len)
+        	combineShift[end+1] -= dir;
+    }
+	
+    for(int i = 1; i < len; i++)
+		combineShift[i] += combineShift[i-1];
+        
+	StringBuilder sb = new StringBuilder();
+	for(int i = 0; i < len; i++)
+		sb.append(rotate(s.charAt(i),combineShift[i]));
+		
+	return sb.toString();
+}
+	
+private static char rotate(char ch, int shift) {
+	return (char)('a'+Math.floorMod((ch-'a'+shift),26));
+}
 ```
