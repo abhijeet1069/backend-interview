@@ -4,7 +4,8 @@
 
 Time complexity describes how an algorithm’s computational work grows with the input size.
 
-It does not directly measure the actual time in seconds. Actual execution time depends on hardware, implementation, compiler optimizations, and other factors.
+It does not directly measure the actual time in seconds. Actual execution time depends on hardware, 
+implementation, compiler optimizations, and other factors.
 
 Common growth order:
 

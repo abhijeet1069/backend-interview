@@ -60,9 +60,9 @@ Also practice implementing:
 
 ### 5. Bit Manipulation
 
-- [ ] LC 136: Single Number
-- [ ] LC 191: Number of 1 Bits
-- [ ] LC 338: Counting Bits
+- [x] LC 136: Single Number
+- [x] LC 191: Number of 1 Bits
+- [x] LC 338: Counting Bits
 - [ ] LC 190: Reverse Bits
 - [ ] LC 268: Missing Number
 - [ ] LC 371: Sum of Two Integers
