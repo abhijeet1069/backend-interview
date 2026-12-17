@@ -63,8 +63,8 @@ Also practice implementing:
 - [x] LC 136: Single Number
 - [x] LC 191: Number of 1 Bits
 - [x] LC 338: Counting Bits
-- [ ] LC 190: Reverse Bits
-- [ ] LC 268: Missing Number
+- [x] LC 190: Reverse Bits
+- [x] LC 268: Missing Number
 - [ ] LC 371: Sum of Two Integers
 - [ ] LC 231: Power of Two
 - [ ] LC 78: Subsets

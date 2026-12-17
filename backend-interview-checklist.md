@@ -230,9 +230,9 @@ Understand:
 
 ### Collections
 
-- [ ] List
-- [ ] ArrayList
-- [ ] LinkedList
+- [x] List
+- [x] ArrayList
+- [x] LinkedList
 - [ ] Set
 - [ ] HashSet
 - [ ] LinkedHashSet

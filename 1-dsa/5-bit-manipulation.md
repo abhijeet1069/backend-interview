@@ -98,3 +98,53 @@ public int[] countBits(int n) {
 	return dp;
     }
 ```
+
+## LC 190 Reverse Bits
+
+```java
+/**
+Reverse bits of a given 32 bits signed integer.
+
+Input: n = 43261596
+Output: 964176192
+
+Integer	    Binary
+43261596	00000010100101000001111010011100
+964176192	00111001011110000010100101000000
+ * 
+*/
+public int reverseBits(int n) {
+    int res = 0;
+    //only 31 shifts for a 32 bit integer, else last one will overflow
+    for(int i = 1; i <= 31; i++) {
+    	res |= (n&1);
+    	res <<= 1;
+    	n >>>= 1;
+    }
+    return res;
+}
+```
+
+##  LC 268 Missing Number
+
+```java
+/**
+Given an array nums containing n distinct numbers in the range [0, n], return the only number 
+in the range that is missing from the array.
+
+Input: nums = [3,0,1]
+Output: 2
+
+Explanation:
+n = 3 since there are 3 numbers, so all numbers are in the range [0,3]. 2 is the missing number in 
+the range since it does not appear in nums.
+ * 
+*/
+public int missingNumber(int[] nums) {
+    int n = nums.length;
+	int sum = (n*(n+1))/2;
+	for(int num : nums)
+		sum -= num;
+    return sum;
+}
+```

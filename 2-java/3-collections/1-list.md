@@ -1,63 +1,48 @@
 # List
 
-List is an interface in the Java Collections framework.
+- List is an interface that defines a contract
+- ArrayList is a resizable array implementation of that contract
+- LinkedList is a doubly linked-list implementation of that contract
 
-It represents an ordered collection of elements.
+## ArrayList
 
-Its important characteristics are:
-- Maintains insertion order
-- Allows duplicate elements
-- Supports index based access
-- Allows null elements in implementaions such as ArrayList
-- Supports insertion, replacement and removal at specific positions
-
-## List Hierarchy
-
-Iterable -> Collection -> List -> ArrayList
+ArrayList is a dynamically resizable array backed by an internal array
 
 ```java
-List<String> names = new ArrayList<>();
+//adding
+List<Integer> list = new ArrayList<>();
+list.add(10); //[10]
+// list.add(2,20); //index out of bounds exception
+list.add(1,20); //[10,20]
+list.addAll(List.of(30,40)); //[10,20,30,40]
+
+//accessing
+int value = list.get(0);
+int size = list.size();
+
+// Updating
+list.set(0, 100);
+
+// Searching
+boolean exists = list.contains(20);
+int index = list.indexOf(30);
+
+// Removing
+list.remove(0);                   // By index
+list.remove(Integer.valueOf(20)); // By object
+
+// Iteration
+for (int x : list) {
+    System.out.println(x);
+}
+
+// Sorting
+list.sort(Integer::compareTo);
+
+// Clearing
+list.clear();
 ```
 
-List defines the contract, ArrayList provides the implementation.
-This is called programming to an interface. You can change the implementation without
-changing most of the code that uses the list.
+## LinkedList
 
-## add()
-
-```java
-List<String> names = new ArrayList<>();
-
-names.add("John"); //adds elements to the end
-names.add("Alex");
-names.add("Peter");
-
-names.add(1, "Sam"); //adds element to a specific index
-```
-
-## get()
-
-```java
-//indexing starts at 0
-String name = names.get(1); //returnd element at index 1
-```
-
-## set()
-
-```java
-//replaces the existing element, does not increase the list size
-names.set(1, "David");
-```
-
-## remove()
-
-```java
-List<Integer> numbers =
-    new ArrayList<>(List.of(10, 20, 30));
-
-//remove(int index)
-numbers.remove(1); //removes element at index 1, which is 20
-
-//remove(Object o)
-numbers.remove(Integer.valueOf(10)); //removes actual integer value 10
-```
+A doubly linked list consisting of inidividual nodes connected through references.
