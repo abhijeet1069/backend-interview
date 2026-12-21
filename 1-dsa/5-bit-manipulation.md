@@ -68,13 +68,13 @@ public int hammingWeight(int n) {
 
 //optimised solution
 public int hammingWeight(int n) {
-        int ctr = 0;
-		while(n > 0 ) {
-        	n &= (n-1);
-        	ctr++;
-        }
-        return ctr;
+    int ctr = 0;
+	while(n > 0 ) {
+        n &= (n-1);
+        ctr++;
     }
+    return ctr;
+}
 ```
 
 ## Dynamic programing, LC 338 Counting Bits
@@ -87,6 +87,13 @@ ans[2i+1] = ans[i]+1 //as you add 1 more but in odd numbers.
 /**
  Given an integer n, return an array ans of length n + 1 such that for each i (0 <= i <= n), ans[i] 
  is the number of 1's in the binary representation of i.
+
+Input: n = 2
+Output: [0,1,1]
+Explanation:
+0 --> 0
+1 --> 1
+2 --> 10
 */
 
 //a highly optimised version
@@ -147,4 +154,54 @@ public int missingNumber(int[] nums) {
 		sum -= num;
     return sum;
 }
+```
+
+## Adder circuits logic , LC 371: Sum of Two Integers
+
+```java
+/**
+Given two integers a and b, return the sum of the two integers without using the operators + and -.
+
+Example 1:
+Input: a = 1, b = 2
+Output: 3
+
+ * 
+*/
+public int getSum(int a, int b) {
+	while(b != 0) {
+		int sum = a^b;
+		int carry = (a&b) << 1;
+		a = sum;
+		b = carry;
+	}
+	return a;
+}
+```
+
+## Bit masking, LC78 Subsets
+
+```java
+/*
+Given an integer array nums of unique elements, return all possible subsets (the power set).
+The solution set must not contain duplicate subsets. Return the solution in any order.
+
+Example 1:
+Input: nums = [1,2,3]
+Output: [[],[1],[2],[1,2],[3],[1,3],[2,3],[1,2,3]]
+**/
+
+public List<List<Integer>> subsets(int[] nums) {
+    int n = nums.length;
+	List<List<Integer>> result = new ArrayList<>();
+	for(int mask = 0; mask < (1 << n); mask++) { //2^n subsets
+	    List<Integer> temp = new ArrayList<>();
+		for(int i = 0; i < n; i++) { //check each bit of 0 to 2^n-1
+			if((mask & (1 << i)) != 0)
+				temp.add(nums[i]);
+		}
+	result.add(temp);
+	}
+    return result;
+    }
 ```

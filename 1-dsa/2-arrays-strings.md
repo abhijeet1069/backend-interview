@@ -3,7 +3,7 @@
 I am noticing that Leetcode is all about finding patterns. And read questions in between
 the lines. Purposefully, it will make you deviate. 
 
-## HashMap application, LC 1 Two Sum
+## LC 1 Two Sum
 
 ```java
 /**
@@ -28,7 +28,7 @@ public int[] twoSum(int[] nums, int target) {
         return new int[]{};
     }
 ```
-## Property of sorted array, LC 167 Two Sum II - Input Array Is Sorted
+## LC 167 Two Sum II - Input Array Is Sorted
 
 ```java
 /**
@@ -94,7 +94,7 @@ public int maxProfit(int[] prices) {
 }
 ```
 
-## HashSet application, LC 217 Contains Duplicate
+## LC 217 Contains Duplicate
 
 First intuition is to use a HashMap and check count, but its a wrong abstraction. 
 Used a HashSet and running time reduced to half. If you read carefully, this problem 
@@ -163,7 +163,7 @@ public int[] productExceptSelf(int[] nums) {
         return result;
     }
 ```
-## Kadane Algorithm, LC 53 Maximum Subarray
+## LC 53 Maximum Subarray
 
 Kadane Algorithm - finds max subarray
 
@@ -192,7 +192,7 @@ public int maxSubArray(int[] nums) {
     }
 ```
 
-## Modified Kadane Algorithm, LC 152 Maximum Product Subarray
+## LC 152 Maximum Product Subarray
 
 ```java
 /**
@@ -227,7 +227,7 @@ public int maxProduct(int[] nums) {
     }	
 ```
 
-## Merging sorted array, LC 88 Merge Sorted Array
+## LC 88 Merge Sorted Array
 
 ```java
 /**
@@ -491,7 +491,7 @@ public int maxArea(int[] height) {
 }
 ```
 
-## LC 42 Trapping Rain Water
+## Monotonic Stack and Prefix, LC 42 Trapping Rain Water
 
 ```java
 /**
@@ -507,6 +507,7 @@ Explanation:
 Here, we used the prefix suffix approach.
 */
 
+//approach using prefix sum
 public int trap(int[] height) {
     
     // build prefix array including the current element
@@ -534,6 +535,25 @@ public int trap(int[] height) {
         }
         return sum;
     }
+
+//approach using monotonic stack
+public int trap(int[] height) {
+    int water = 0;
+    Deque<Integer> stack = new ArrayDeque<>();
+    for(int i = 0; i < height.length; i++) {
+        while(!stack.isEmpty() && height[stack.peek()] < height[i]) {
+        	int bottom = stack.pop();
+        	if(stack.isEmpty())
+        		break;
+        	int left = stack.peek();
+        	int width = i - left - 1;
+        	int minHeight = Math.min(height[i], height[left]) - height[bottom];
+        	water += width*minHeight;
+        }
+        stack.push(i);
+    }
+    return water;
+}
 ```
 
 
@@ -608,7 +628,7 @@ rotate 3 steps to the right: [5,6,7,1,2,3,4]
     }
 ```
 
-## Boyre Moore voting algorithm, LC 169 Majority Element
+## LC 169 Majority Element
 
 ```java
 /**
@@ -618,25 +638,26 @@ rotate 3 steps to the right: [5,6,7,1,2,3,4]
  * 
  * Input: nums = [3,2,3]
 Output: 3
- * 
-*/
+
 //uses Boyer Moore voting algorithm : works on cancellation
 //this could be solved using a hashmap, but it would store much unnecessary information
+ * 
+*/
+
 public int majorityElement(int[] nums) {
-    int count = 0; 
-    int candidate = 0;
-          
-    for (int num : nums) {
-        if (count == 0) 
-            candidate = num;
-            
-        if (num == candidate)
-            count++;
-        else 
-            count--; //cancel the opposing votes
-        }
-    return candidate;
+    int tally = 0;
+    int majority = -1;
+    for(int num : nums) {
+        if(tally == 0)
+        	majority = num;
+
+        if(majority != num)
+        	tally--;
+        else
+        	tally++;
     }
+    return majority;
+}
 ```
 
 ## Difference arrays and prefix sum ,LC 1109 Corporate Flight Bookings
@@ -691,7 +712,6 @@ public int[] corpFlightBookings(int[][] bookings, int n) {
 
     return res;
 }
-
 ```
 
 ## Difference arrays LC 1094 Car Pooling
@@ -746,7 +766,7 @@ public boolean carPooling(int[][] trips, int capacity) {
 }
 ```
 
-## Difference arrays, LC 2381 Shifting Letters II
+## Difference arrays and rotate, LC 2381 Shifting Letters II
 
 Especially check rotate(), and check floorMod() function
 

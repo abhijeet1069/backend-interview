@@ -4,27 +4,27 @@
 
 ### 2. Arrays & Two Pointers
 
-- [x] LC 1: Two Sum
-- [x] LC 167: Two Sum II - Input Array Is Sorted
-- [x] LC 121: Best Time to Buy and Sell Stock
-- [x] LC 217: Contains Duplicate
+- [x] LC 1: Two Sum -> Hashmap application
+- [x] LC 167: Two Sum II - Input Array Is Sorted -> Sum property of sorted arrays
+- [x] LC 121: Best Time to Buy and Sell Stock -> Greedy approach to optimise profit by reducing buying price
+- [x] LC 217: Contains Duplicate -> HashSet application
 - [x] LC 238: Product of Array Except Self
-- [x] LC 53: Maximum Subarray
-- [x] LC 152: Maximum Product Subarray
-- [x] LC 88: Merge Sorted Array
+- [x] LC 53: Maximum Subarray -> Kadane algorithm
+- [x] LC 152: Maximum Product Subarray -> Modified Kadane Algorithm
+- [x] LC 88: Merge Sorted Array -> Merging sorted arrays
 - [x] LC 283: Move Zeroes
 - [x] LC 26: Remove Duplicates from Sorted Array
 - [x] LC 27: Remove Element
 - [x] LC 977: Squares of a Sorted Array
 - [x] LC 15: 3Sum
 - [x] LC 11: Container With Most Water
-- [x] LC 42: Trapping Rain Water
+- [x] LC 42: Trapping Rain Water -> Monotonic Stack
 - [x] LC 75: Sort Colors
 - [x] LC 189: Rotate Array
-- [x] LC 169: Majority Element
+- [x] LC 169: Majority Element -> Boyre Moore Voting Algorithm
 - [x] LC 1109: Corporate Flight Bookings 
 - [x] LC 1094: Car Pooling
-- [ ] LC 2381: Shifting Letters II 
+- [x] LC 2381: Shifting Letters II 
     
 ### 3. Sliding Window
 
@@ -61,115 +61,115 @@ Also practice implementing:
 ### 5. Bit Manipulation
 
 - [x] LC 136: Single Number
-- [x] LC 191: Number of 1 Bits
+- [x] LC 191: Number of 1 Bits -> Kerninghan's Algorithm
 - [x] LC 338: Counting Bits
 - [x] LC 190: Reverse Bits
 - [x] LC 268: Missing Number
-- [ ] LC 371: Sum of Two Integers
-- [ ] LC 231: Power of Two
-- [ ] LC 78: Subsets
+- [x] LC 371: Sum of Two Integers
+- [x] LC 231: Power of Two
+- [x] LC 78: Subsets
 
 ### 6. Hashing
 
-- [ ] 27. Two Sum — LC 1
-- [ ] 28. Group Anagrams — LC 49
-- [ ] 29. Top K Frequent Elements — LC 347
-- [ ] 30. Valid Anagram — LC 242
-- [ ] 31. Longest Consecutive Sequence — LC 128
-- [ ] 32. Subarray Sum Equals K — LC 560
-- [ ] 33. Isomorphic Strings — LC 205
-- [ ] 34. Happy Number — LC 202
-- [ ] 35. Longest Substring Without Repeating Characters — LC 3
+- [x] LC 1: Two Sum
+- [ ] LC 49: Group Anagrams
+- [ ] LC 347: Top K Frequent Elements
+- [ ] LC 242: Valid Anagram
+- [ ] LC 128: Longest Consecutive Sequence
+- [ ] LC 560: Subarray Sum Equals K
+- [ ] LC 205: Isomorphic Strings
+- [ ] LC 202: Happy Number
+- [ ] LC 3: Longest Substring Without Repeating Characters
 
 
 ### 7. Strings
 
-- [ ] 36. Valid Palindrome — LC 125
-- [ ] 37. Valid Anagram — LC 242
-- [ ] 38. Longest Common Prefix — LC 14
-- [ ] 39. Reverse Words in a String — LC 151
-- [ ] 40. String to Integer (atoi) — LC 8
-- [ ] 41. Longest Palindromic Substring — LC 5
-- [ ] 42. Palindromic Substrings — LC 647
-- [ ] 43. Encode and Decode Strings — LC 271
-- [ ] 44. Compare Version Numbers — LC 165
+- [ ] LC 125: Valid Palindrome
+- [ ] LC 242: Valid Anagram
+- [ ] LC 14: Longest Common Prefix
+- [ ] LC 151: Reverse Words in a String
+- [ ] LC 8: String to Integer (atoi)
+- [ ] LC 5: Longest Palindromic Substring
+- [ ] LC 647: Palindromic Substrings
+- [ ] LC 271: Encode and Decode Strings
+- [ ] LC 165: Compare Version Numbers
 
 
 ### 8. Linked Lists
 
-- [ ] 45. Reverse Linked List — LC 206
-- [ ] 46. Merge Two Sorted Lists — LC 21
-- [ ] 47. Linked List Cycle — LC 141
-- [ ] 48. Linked List Cycle II — LC 142
-- [ ] 49. Middle of the Linked List — LC 876
-- [ ] 50. Remove Nth Node From End of List — LC 19
-- [ ] 51. Reorder List — LC 143
-- [ ] 52. Add Two Numbers — LC 2
-- [ ] 53. Copy List with Random Pointer — LC 138
-- [ ] 54. Merge K Sorted Lists — LC 23
-- [ ] 55. Reverse Nodes in k-Group — LC 25
+- [ ] Reverse Linked List — LC 206
+- [ ] Merge Two Sorted Lists — LC 21
+- [ ] Linked List Cycle — LC 141
+- [ ] Linked List Cycle II — LC 142
+- [ ] Middle of the Linked List — LC 876
+- [ ] Remove Nth Node From End of List — LC 19
+- [ ] Reorder List — LC 143
+- [ ] Add Two Numbers — LC 2
+- [ ] Copy List with Random Pointer — LC 138
+- [ ] Merge K Sorted Lists — LC 23
+- [ ] Reverse Nodes in k-Group — LC 25
 
 ### 9. Stack & Queue
 
-- [ ] 56. Valid Parentheses — LC 20
-- [ ] 57. Min Stack — LC 155
-- [ ] 58. Implement Queue using Stacks — LC 232
-- [ ] 59. Implement Stack using Queues — LC 225
-- [ ] 60. Evaluate Reverse Polish Notation — LC 150
-- [ ] 61. Daily Temperatures — LC 739
-- [ ] 62. Next Greater Element I — LC 496
-- [ ] 63. Next Greater Element II — LC 503
-- [ ] 64. Largest Rectangle in Histogram — LC 84
-- [ ] 65. Asteroid Collision — LC 735
-- [ ] 66. Decode String — LC 394
+- [ ] Valid Parentheses — LC 20
+- [ ] Min Stack — LC 155
+- [ ] Implement Queue using Stacks — LC 232
+- [ ] Implement Stack using Queues — LC 225
+- [ ] Evaluate Reverse Polish Notation — LC 150
+- [ ] Daily Temperatures — LC 739
+- [ ] Next Greater Element I — LC 496
+- [ ] Next Greater Element II — LC 503
+- [ ] Largest Rectangle in Histogram — LC 84
+- [ ] Asteroid Collision — LC 735
+- [ ] Decode String — LC 394
 
 
 ### 10. Binary Search
 
-- [ ] 67. Binary Search — LC 704
-- [ ] 68. Search Insert Position — LC 35
-- [ ] 69. Search a 2D Matrix — LC 74
-- [ ] 70. First Bad Version — LC 278
-- [ ] 71. Find First and Last Position — LC 34
-- [ ] 72. Search in Rotated Sorted Array — LC 33
-- [ ] 73. Search in Rotated Sorted Array II — LC 81
-- [ ] 74. Find Minimum in Rotated Sorted Array — LC 153
-- [ ] 75. Koko Eating Bananas — LC 875
-- [ ] 76. Capacity To Ship Packages Within D Days — LC 1011
-- [ ] 77. Find Peak Element — LC 162
-- [ ] 78. Median of Two Sorted Arrays — LC 4
+- [ ] Binary Search — LC 704
+- [ ] Search Insert Position — LC 35
+- [ ] Search a 2D Matrix — LC 74
+- [ ] First Bad Version — LC 278
+- [ ] Find First and Last Position — LC 34
+- [ ] Search in Rotated Sorted Array — LC 33
+- [ ] Search in Rotated Sorted Array II — LC 81
+- [ ] Find Minimum in Rotated Sorted Array — LC 153
+- [ ] Koko Eating Bananas — LC 875
+- [ ] Capacity To Ship Packages Within D Days — LC 1011
+- [ ] Find Peak Element — LC 162
+- [ ] Median of Two Sorted Arrays — LC 4
 
 ### 11. Recursion
 
-- [ ] 79. Fibonacci Number — LC 509
-- [ ] 80. Power of Two — LC 231
-- [ ] 81. Pow(x, n) — LC 50
-- [ ] 82. Reverse Linked List — LC 206
-- [ ] 83. Maximum Depth of Binary Tree — LC 104
-- [ ] 84. Same Tree — LC 100
-- [ ] 85. Subtree of Another Tree — LC 572
+- [ ] Fibonacci Number — LC 509
+- [ ] Power of Two — LC 231
+- [ ] Pow(x, n) — LC 50
+- [ ] Reverse Linked List — LC 206
+- [ ] Maximum Depth of Binary Tree — LC 104
+- [ ] Same Tree — LC 100
+- [ ] Subtree of Another Tree — LC 572
 
 
 ### 12. Binary Trees
 
-- [ ] 86. Maximum Depth of Binary Tree — LC 104
-- [ ] 87. Invert Binary Tree — LC 226
-- [ ] 88. Same Tree — LC 100
-- [ ] 89. Symmetric Tree — LC 101
-- [ ] 90. Diameter of Binary Tree — LC 543
-- [ ] 91. Balanced Binary Tree — LC 110
-- [ ] 92. Binary Tree Level Order Traversal — LC 102
-- [ ] 93. Binary Tree Right Side View — LC 199
-- [ ] 94. Binary Tree Zigzag Level Order Traversal — LC 103
-- [ ] 95. Lowest Common Ancestor of a Binary Tree — LC 236
-- [ ] 96. Path Sum — LC 112
-- [ ] 97. Path Sum II — LC 113
-- [ ] 98. Binary Tree Paths — LC 257
-- [ ] 99. Count Good Nodes in Binary Tree — LC 1448
-- [ ] 100. Validate Binary Search Tree — LC 98
-- [ ] 101. Kth Smallest Element in a BST — LC 230
-- [ ] 102. Construct Binary Tree from Preorder and Inorder Traversal — LC 105
-- [ ] 103. Serialize and Deserialize Binary Tree — LC 297
+- [ ] Maximum Depth of Binary Tree — LC 104
+- [ ] Invert Binary Tree — LC 226
+- [ ] Same Tree — LC 100
+- [ ] Symmetric Tree — LC 101
+- [ ] Diameter of Binary Tree — LC 543
+- [ ] Balanced Binary Tree — LC 110
+- [ ] Binary Tree Level Order Traversal — LC 102
+- [ ] Binary Tree Right Side View — LC 199
+- [ ] Binary Tree Zigzag Level Order Traversal — LC 103
+- [ ] Lowest Common Ancestor of a Binary Tree — LC 236
+- [ ] Path Sum — LC 112
+- [ ] Path Sum II — LC 113
+- [ ] Binary Tree Paths — LC 257
+- [ ] Count Good Nodes in Binary Tree — LC 1448
+- [ ] Validate Binary Search Tree — LC 98
+- [ ] Kth Smallest Element in a BST — LC 230
+- [ ] Construct Binary Tree from Preorder and Inorder Traversal — LC 105
+- [ ] Serialize and Deserialize Binary Tree — LC 297
 
 ### 13. Heap / Priority Queue
 

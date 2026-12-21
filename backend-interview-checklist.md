@@ -233,14 +233,14 @@ Understand:
 - [x] List
 - [x] ArrayList
 - [x] LinkedList
-- [ ] Set
-- [ ] HashSet
-- [ ] LinkedHashSet
-- [ ] TreeSet
-- [ ] Map
+- [x] Map
 - [ ] HashMap
 - [ ] LinkedHashMap
 - [ ] TreeMap
+- [x] Set
+- [x] HashSet
+- [ ] LinkedHashSet
+- [ ] TreeSet
 - [ ] Queue
 - [ ] Deque
 - [ ] PriorityQueue
