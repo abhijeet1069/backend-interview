@@ -181,43 +181,24 @@ Output: false
  * 
 */
 
-public class HappyNumber {
-    //used as a cache
-	static Map<Integer,Integer> map = new HashMap<>();
-	
-    //uses floyd cycle detection algorithm
-	public boolean isHappy(int n) {
+public boolean isHappy(int n) {
+    int slow = n, fast = n;
+	do {
+        slow = getNext(slow);
+        fast = getNext(getNext(fast));
+    }while(slow != fast);
 		
-		int slow = n, fast = n;
-        //will have to use do-while loop 
-        // as normal while loop will fail in first try itself as slow and fast are both equal 
-		do{
-        	slow = getNext(slow);
-        	fast = getNext(getNext(fast));
-        }while(slow != fast);
-        
-        //once you reach 1 you can't escape it, you will keep getting one
-        return slow == 1;
-    }
+	return slow == 1;
+}
 	
-	
-	private int getNext(int num) {
-		if(map.containsKey(num))
-			return map.get(num);
-		map.put(num, sumOfSquares(num));
-		return map.get(num);
+private int getNext(int num) { //this is a good optimisation
+	int sum = 0;
+	while(num > 0) {
+		int r = num%10;
+		sum += r*r;
+		num /= 10;
 	}
-
-	//returns sum of squares of digits
-	private int sumOfSquares(int num) {
-		int sum = 0;
-		while(num != 0) {
-			int dig = num%10;
-			sum += dig*dig;
-			num /= 10;
-		}
-		return sum;
-	}
+	return sum;
 }
 ```
 

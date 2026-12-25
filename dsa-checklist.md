@@ -12,7 +12,7 @@
 - [x] LC 53: Maximum Subarray -> Kadane algorithm
 - [x] LC 152: Maximum Product Subarray -> Modified Kadane Algorithm
 - [x] LC 88: Merge Sorted Array -> Merging sorted arrays
-- [x] LC 283: Move Zeroes
+- [x] LC 283: Move Zeroes -> Non zero elements are the main thing
 - [x] LC 26: Remove Duplicates from Sorted Array
 - [x] LC 27: Remove Element
 - [x] LC 977: Squares of a Sorted Array
@@ -72,14 +72,14 @@ Also practice implementing:
 ### 6. Hashing
 
 - [x] LC 1: Two Sum
-- [ ] LC 49: Group Anagrams
-- [ ] LC 347: Top K Frequent Elements
-- [ ] LC 242: Valid Anagram
-- [ ] LC 128: Longest Consecutive Sequence
-- [ ] LC 560: Subarray Sum Equals K
-- [ ] LC 205: Isomorphic Strings
-- [ ] LC 202: Happy Number
-- [ ] LC 3: Longest Substring Without Repeating Characters
+- [x] LC 49: Group Anagrams -> Using HashMap for grouping
+- [x] LC 347: Top K Frequent Elements -> Using Priority Queue to find k most frequent elements
+- [x] LC 242: Valid Anagram
+- [x] LC 128: Longest Consecutive Sequence
+- [x] LC 560: Subarray Sum Equals K -> Prefix HashMap, tough one
+- [x] LC 205: Isomorphic Strings -> maintaing one to one mapping
+- [x] LC 202: Happy Number
+- [x] LC 3: Longest Substring Without Repeating Characters -> Compare right but remove from left
 
 
 ### 7. Strings
@@ -170,6 +170,8 @@ Also practice implementing:
 - [ ] Kth Smallest Element in a BST — LC 230
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal — LC 105
 - [ ] Serialize and Deserialize Binary Tree — LC 297
+- [ ] Red Black tree
+- [ ] B-Tree
 
 ### 13. Heap / Priority Queue
 

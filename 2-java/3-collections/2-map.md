@@ -61,8 +61,43 @@ Internally, HashMap maintains an array of buckets.
 Each bucket can hold a node containing a key, value, hash and reference to next node.
 
 ```java
+static class Node<K,V> implements Map.Entry<K,V> {
 
+    final int hash;
+    final K key;
+    V value;
+
+    Node<K,V> next;
+
+    Node(int hash, K key, V value, Node<K,V> next) {
+        this.hash = hash;
+        this.key = key;
+        this.value = value;
+        this.next = next;
+    }
+}
+
+static final int hash(Object key) {
+    int h;
+
+    return (key == null) ? 0 :
+        (h = key.hashCode()) ^ (h >>> 16); //hash-spreading
+}
+
+if (existing.hash == hash &&
+    (existing.key == key ||
+     key.equals(existing.key))) {
+
+    existing.value = newValue; //value with same hash overwrites 
+}
 ```
+When the number of entries exceeds the threshold, HashMap increases its capacity.
+
+Treeification is the process of converting a linked list of HashMap entries into a Red-Black 
+Tree when too many entries accumulate in the same bucket.
+
+During resizing, if a tree bin becomes sufficiently small, HashMap can convert it back into a 
+linked list. This is called untreeification.
 
 ## LinkedHashMap
 
@@ -96,4 +131,17 @@ static class Entry<K,V> extends HashMap.Node<K,V> {
 }
 ```
 
-![Linked HashMap implementation](../img/linkedHmap.jpg)
+![Linked HashMap implementation](./img/linkedHmap.jpg)
+
+## TreeMap
+
+TreeMap is a Java implmentation of the NavigableMap interface, backed by a Red-Black tree.
+
+```java
+Map<Integer,String> map = new TreeMap<>();
+map.put(30, "Sam");
+map.put(10, "Harry");
+map.put(20, "Snehal");
+//{10=Harry, 20=Snehal, 30=Sam}
+System.out.println(map);
+```

@@ -71,3 +71,10 @@ System.out.println(numbers); //[30, 10, 20]
 ```
 
 ## TreeSet
+
+TreeSet is a Java implementation of the NavigableSet interface, backed internally by a TreeMap.
+
+It stores unique elements in sorted order, using a Red-Black Tree.
+
+1. No duplicate elements.
+2. Elements are always maintained in sorted order.

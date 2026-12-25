@@ -234,13 +234,13 @@ Understand:
 - [x] ArrayList
 - [x] LinkedList
 - [x] Map
-- [ ] HashMap
-- [ ] LinkedHashMap
-- [ ] TreeMap
+- [x] HashMap
+- [x] LinkedHashMap
+- [x] TreeMap
 - [x] Set
 - [x] HashSet
-- [ ] LinkedHashSet
-- [ ] TreeSet
+- [x] LinkedHashSet
+- [x] TreeSet
 - [ ] Queue
 - [ ] Deque
 - [ ] PriorityQueue
