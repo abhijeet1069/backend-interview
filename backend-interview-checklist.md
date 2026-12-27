@@ -241,22 +241,22 @@ Understand:
 - [x] HashSet
 - [x] LinkedHashSet
 - [x] TreeSet
-- [ ] Queue
-- [ ] Deque
-- [ ] PriorityQueue
-- [ ] Internal structure
-- [ ] Complexity
-- [ ] Ordering
-- [ ] Null behavior
-- [ ] Thread safety
-- [ ] Appropriate use cases
+- [x] Queue
+- [x] Deque
+- [x] PriorityQueue
+- [x] Internal structure
+- [x] Complexity
+- [x] Ordering
+- [x] Null behavior 
+- [x] Thread safety
+- [x] Appropriate use cases
 
 ### `equals()` / `hashCode()`
 
-- [ ] Contract
-- [ ] HashMap behavior
-- [ ] Mutable keys
-- [ ] Custom objects as keys
+- [x] Contract
+- [x] HashMap behavior
+- [x] Mutable keys
+- [x] Custom objects as keys
 
 ### Generics
 
