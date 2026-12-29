@@ -260,8 +260,8 @@ Understand:
 
 ### Generics
 
-- [ ] Generic classes
-- [ ] Generic methods
+- [x] Generic classes
+- [x] Generic methods
 - [ ] Bounded types
 - [ ] Wildcards
 - [ ] `? extends`
@@ -349,7 +349,6 @@ Understand:
 - [ ] OutOfMemoryError
 - [ ] StackOverflowError
 - [ ] Execution Pipeline
-
 
 ## 5. Spring Framework ⭐⭐⭐⭐⭐
 
@@ -774,8 +773,6 @@ Spring Boot
 - [ ] Reverse proxy
 - [ ] Load balancer
 - [ ] WebSocket
-
----
 
 ## 14. Operating Systems ⭐⭐⭐
 

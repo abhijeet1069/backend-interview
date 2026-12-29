@@ -131,7 +131,7 @@ static class Entry<K,V> extends HashMap.Node<K,V> {
 }
 ```
 
-![Linked HashMap implementation](./img/linkedHmap.jpg)
+![Linked HashMap implementation](./res/linkedHmap.jpg)
 
 ## TreeMap
 

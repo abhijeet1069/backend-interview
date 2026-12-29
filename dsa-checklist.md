@@ -8,7 +8,7 @@
 - [x] LC 167: Two Sum II - Input Array Is Sorted -> Sum property of sorted arrays
 - [x] LC 121: Best Time to Buy and Sell Stock -> Greedy approach to optimise profit by reducing buying price
 - [x] LC 217: Contains Duplicate -> HashSet application
-- [x] LC 238: Product of Array Except Self
+- [x] LC 238: Product of Array Except Self -> prefix suffix product
 - [x] LC 53: Maximum Subarray -> Kadane algorithm
 - [x] LC 152: Maximum Product Subarray -> Modified Kadane Algorithm
 - [x] LC 88: Merge Sorted Array -> Merging sorted arrays
@@ -84,7 +84,7 @@ Also practice implementing:
 
 ### 7. Strings
 
-- [ ] LC 125: Valid Palindrome
+- [x] LC 125: Valid Palindrome
 - [ ] LC 242: Valid Anagram
 - [ ] LC 14: Longest Common Prefix
 - [ ] LC 151: Reverse Words in a String

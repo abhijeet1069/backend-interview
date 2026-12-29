@@ -175,6 +175,8 @@ public class MyDeque {
 
 ## PriorityQueue
 
+![Priority Queue](./res/priority-queue.pdf)
+
 ### Inbuilt
 
 ```java

@@ -129,7 +129,7 @@ public boolean containsDuplicate(int[] nums) {
     }
 ```
 
-## Prefix Suffix Sum, LC 238 Product of Array Except Self
+## LC 238 Product of Array Except Self
 
 ```java
 /**
