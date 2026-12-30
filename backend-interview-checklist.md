@@ -270,12 +270,12 @@ Understand:
 
 ### Exceptions
 
-- [ ] Checked exceptions
-- [ ] Unchecked exceptions
-- [ ] Error vs Exception
-- [ ] `try/catch/finally`
-- [ ] Try-with-resources
-- [ ] Custom exceptions
+- [x] Checked exceptions
+- [x] Unchecked exceptions
+- [x] Error vs Exception
+- [x] `try/catch/finally`
+- [x] Try-with-resources
+- [x] Custom exceptions
 
 ### Functional Java
 
