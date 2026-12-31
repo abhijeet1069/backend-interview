@@ -63,28 +63,81 @@ Threads belonging to the same process share resources such as:
 - Global/static data
 - Process level resources
 
-## Concurrency vs Parallelism
+## Monitor
 
-### Concurrency
+A monitor is a synchronization mechanism that controls access to shared resources among
+multiple threads.
 
-Multiple tasks make progress during overlapping periods.
+Java monitors are reentrant.
+A thread that already owns a monitor can acquire that same monitor again.
 
-```text
-Time --->
+### The monitor : a conceptual lock associated with an object
 
-Task A:  A A     A A
-Task B:      B B     B B
+```java
+Object lock = new Object();
+
+synchronized (lock) {
+    // Critical section
+}
 ```
 
-### Parallelism
+When a thread enters the critical section, it must acquire the monitor associated with lock.
+It provides important capabilities:
 
-Multiple tasks execute at the same time, typically on different CPU cores.
+- Mutual exclusion : Only one thread can own monitor at a time
+- Visibility : Unlocking and subsequently locking the same monitor establishes a happens-before 
+	relationship.
+- Coordination: Threads can use wait(), notify() and notifyAll() to coordinate their activities.
 
-```text
-Time --->
+### How does Java use monitors?
 
-Core 1:  A A A A A A
-Core 2:  B B B B B B
+There are three common ways to acquire an object's monitor.
+
+1. Synchronized instance method
+
+```java
+class Counter {
+
+    public synchronized void increment() {
+        // Critical section
+    }
+}
+
+//acquires lock on current object, equivalent to below
+class Counter {
+
+    public void increment() {
+        synchronized (this) {
+            // Critical section
+        }
+    }
+}
+```
+
+2. Synchronized block
+
+```java
+//monitor belongs to lock, not necessarily the Counter instance 
+
+class Counter {
+    private final Object lock = new Object();
+    public void increment() {
+        synchronized (lock) {
+            // Critical section
+        }
+    }
+}
+```
+
+3. Static synchronized method
+
+```java
+class Counter {
+    //acquires the monitor of the Counter.class object.
+    public static synchronized void increment() {
+        // Critical section
+    }
+}
 ```
 
 ## Volatile
@@ -171,13 +224,11 @@ A thread enters new when its Thread object has been created but start() has not
 been called.
 
 ```java
-public class ThreadExample {
-	public static void main(String[] args) {
-		Thread t = new Thread(()->{
-            System.out.println("hello world");
-                });
-		System.out.println(t.getState()); //NEW
-	}
+public static void main(String[] args) {
+	Thread t = new Thread(()->{
+    System.out.println("hello world");
+    });
+	System.out.println(t.getState()); //NEW
 }
 ```
 
@@ -193,7 +244,86 @@ In Java, RUNNABLE includes both:
 The OS scheduler decides when a thread actually gets CPU time.
 There is no separate Java READY or RUNNING state. 
 
+```java
+public static void main(String[] args) {
+	Thread worker = new Thread(()->{
+		long sum = 0;
+		for(int i = 0; i < 10_000_000; i++)
+			sum += i;
+	}, "worker-1"); //(runnable implementation, thread name)
+		
+	worker.start();
+	//worker-1 state: RUNNABLE
+	System.out.println(worker.getName()+" state: "+worker.getState());
+}
+```
+
 ### BLOCKED
+
+A thread enters BLOCKED when it is waiting to acquire a monitor lock to enter a synchronized
+block or method
+
+```java
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+
+/**
+[17:10:03.599] t1 ENTERED LOCK
+[17:10:03.787] t1: TIMED_WAITING
+[17:10:03.787] t2: BLOCKED
+[17:10:05.607] t1 EXITING LOCK
+[17:10:05.607] t2 ENTERED LOCK
+[17:10:07.616] t2 EXITING LOCK
+ * */
+
+public class SimpleLockedExample {
+	
+	private static final Object LOCK = new Object();
+	private static final DateTimeFormatter FMT = DateTimeFormatter.ofPattern("HH:mm:ss.SSS");
+	
+	private static String now() {
+        return LocalTime.now().format(FMT);
+    }
+	
+	static void work() {
+		synchronized(LOCK) {
+			String me = Thread.currentThread().getName();
+			try {
+				System.out.println("[" + now() + "] " + me + " ENTERED LOCK");
+				Thread.sleep(2000);
+			} catch (InterruptedException e) {
+				e.printStackTrace();
+			} //hold the lock, whoever comes first
+			System.out.println("[" + now() + "] " + me + " EXITING LOCK");
+		}
+	}
+	
+	public static void main(String[] args) throws InterruptedException{
+		Thread t1 = new Thread(SimpleLockedExample::work,"t1");
+		Thread t2 = new Thread(SimpleLockedExample::work,"t2");
+		
+		t1.start();
+		Thread.sleep(100); //main sleeps for 100 sec
+		t2.start();
+		Thread.sleep(100);
+		
+		System.out.println("[" + now() + "] " +"t1: " + t1.getState()); // TIMED_WAITING
+        System.out.println("[" + now() + "] " +"t2: " + t2.getState()); // BLOCKED
+
+        t1.join();
+        t2.join();
+	}
+}
+```
+
 ### WAITING
+
+A thread enters WAITING when it waits indefinitely for another thread to perform some action.
+
 ### TIMED_WAITING
+
+A thread enters TIMED_WAITING when it waits for a specified duration.
+
 ### TERMINATED
+
+A thread enters TERMINATED when its execution completes.
